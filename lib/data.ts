@@ -1,0 +1,243 @@
+export interface NavChild {
+  label: string;
+  href: string;
+  description?: string;
+}
+
+export interface MegaMenuColumn {
+  heading: string;
+  items: { label: string; href: string }[];
+}
+
+export interface NavItem {
+  label: string;
+  href: string;
+  children?: NavChild[];
+  megaMenu?: MegaMenuColumn[];
+}
+
+export type ProductGroup =
+  | "edible-mineral"
+  | "lamps-decor"
+  | "wellness-spa"
+  | "livestock-oem";
+
+export interface ProductItem {
+  slug: string;
+  categoryKey: string;
+  group: ProductGroup;
+  groupLabel: string;
+  title: string;
+  shortDescription: string;
+  fullDescription: string;
+  image: string;
+  alt: string;
+  applications: string[];
+  packagingOptions: string[];
+  grades: string[];
+}
+
+export const PRODUCT_MEGA_MENU: MegaMenuColumn[] = [
+  {
+    heading: "Edible & Mineral Salts",
+    items: [
+      { label: "Rock Salt", href: "/products?category=rock-salt" },
+      { label: "Black Color Salt", href: "/products?category=black-salt" },
+      { label: "Natural Table Salt Grind", href: "/products?category=table-salt" },
+      { label: "Salt Cooking Slabs", href: "/products?category=cooking-slabs" },
+      { label: "Natural Salt Slab", href: "/products?category=salt-slab" },
+    ],
+  },
+  {
+    heading: "Salt Lamps & Décor",
+    items: [
+      { label: "Christmas Tree Salt Lamp", href: "/products?category=christmas-tree-lamp" },
+      { label: "Mushroom Salt Lamps", href: "/products?category=mushroom-lamp" },
+      { label: "Salt Lamps (Animals Crafted)", href: "/products?category=animal-lamps" },
+      { label: "Salt Lamp Bowl", href: "/products?category=lamp-bowl" },
+      { label: "Crafted Candle Holders", href: "/products?category=candle-holders" },
+    ],
+  },
+  {
+    heading: "Wellness, Spa & Livestock",
+    items: [
+      { label: "Natural Bath Salt Chunks", href: "/products?category=bath-salt" },
+      { label: "Salt Massage", href: "/products?category=salt-massage" },
+      { label: "Animal Salt Licks Products", href: "/products?category=animal-licks" },
+      { label: "Private Label & OEM", href: "/products?category=private-label" },
+    ],
+  },
+];
+
+export const NAV_ITEMS: NavItem[] = [
+  { label: "Home", href: "/" },
+  { label: "About Us", href: "/about" },
+  {
+    label: "Products",
+    href: "/products",
+    megaMenu: PRODUCT_MEGA_MENU,
+  },
+  { label: "Salt Mines", href: "/salt-mines" },
+  { label: "Medical Benefits", href: "/medical-benefits" },
+  { label: "Contact Us", href: "/contact" },
+];
+
+export const HERO_TRUST_ITEMS = [
+  { label: "Premium Quality", icon: "gem" as const },
+  { label: "Worldwide Export", icon: "globe" as const },
+  { label: "100% Natural", icon: "leaf" as const },
+  { label: "Trusted Partner", icon: "handshake" as const },
+];
+
+export const ABOUT_HIGHLIGHTS = [
+  {
+    title: "Direct Mine Access",
+    description: "Sourced directly from Khewra Salt Mines for consistent purity and supply.",
+  },
+  {
+    title: "Global Export Network",
+    description: "Containerized bulk and retail shipments to international B2B partners.",
+  },
+  {
+    title: "Custom Packaging",
+    description: "Flexible food-grade pouches, jars, grinders, and bulk totes tailored to your market.",
+  },
+];
+
+export const PRODUCTS: ProductItem[] = [
+  {
+    slug: "himalayan-rock-salt",
+    categoryKey: "rock-salt",
+    group: "edible-mineral",
+    groupLabel: "Edible & Mineral Salts",
+    title: "Himalayan Rock Salt",
+    shortDescription: "Natural and unrefined salt in its purest form.",
+    fullDescription:
+      "Hand-selected pink Himalayan rock salt crystals mined from ancient marine deposits in the Salt Range. Available in 2–5 mm coarse, 20–50 mesh fine, and raw boulders.",
+    image: "/images/3342498911ebf5fa88a5c6999fefebaa.jpg",
+    alt: "Raw unrefined pink Himalayan rock salt crystals",
+    applications: ["Culinary seasoning", "Grinder refills", "Food manufacturing"],
+    packagingOptions: ["25 kg PP/Kraft bags", "500 g – 1 kg retail pouches", "1 MT jumbo totes"],
+    grades: ["Fine (20–50 mesh)", "Coarse (2–5 mm)", "Raw Lumps (2–5 cm)"],
+  },
+  {
+    slug: "crystal-white-table-salt",
+    categoryKey: "table-salt",
+    group: "edible-mineral",
+    groupLabel: "Edible & Mineral Salts",
+    title: "Natural Table Salt Grind",
+    shortDescription: "Pure, crystal white & pink table-grade salt.",
+    fullDescription:
+      "Cleanly milled 30-mesh crystal white and light-pink Himalayan table salt with crisp salinity and high mineral purity for gourmet kitchens and foodservice.",
+    image: "/images/2dbfd6387cf80a995a2eeb015f5a5954.jpg",
+    alt: "Fine crystal white Himalayan table salt in a ceramic dish",
+    applications: ["Tabletop seasoning", "Bakery & food service", "Brine preparation"],
+    packagingOptions: ["25 kg export bags", "Retail shakers & pouches", "Bulk foodservice tubs"],
+    grades: ["30 Mesh Refined", "Extra Fine Table Grade", "Coarse Crystal"],
+  },
+  {
+    slug: "black-color-salt",
+    categoryKey: "black-salt",
+    group: "edible-mineral",
+    groupLabel: "Edible & Mineral Salts",
+    title: "Black Color Salt (Kala Namak)",
+    shortDescription: "Distinctive kiln-fired mineral salt with bold aroma.",
+    fullDescription:
+      "Traditional Himalayan black salt granules and powder prized for culinary spice blends, vegan egg-flavor formulations, and digestive wellness applications.",
+    image: "/images/black salt.jpg",
+    alt: "Himalayan black color salt (Kala Namak) mineral crystals",
+    applications: ["Spice & masala blends", "Vegan culinary seasoning", "Food processing"],
+    packagingOptions: ["25 kg moisture-barrier bags", "Retail pouches", "Bulk drums"],
+    grades: ["2–5 mm Granules", "Fine Powder (50 mesh)", "Raw Black Lumps"],
+  },
+  {
+    slug: "salt-cooking-slabs",
+    categoryKey: "cooking-slabs",
+    group: "edible-mineral",
+    groupLabel: "Edible & Mineral Salts",
+    title: "Salt Cooking Slabs & Natural Slabs",
+    shortDescription: "Dense pink salt grilling blocks and culinary platters.",
+    fullDescription:
+      "Hand-cut, food-safe Himalayan salt cooking slabs and serving tiles that retain high heat for searing seafood, steaks, and vegetables or chilling desserts.",
+    image: "/images/Salt Cooking Slabs & Natural Slabs.jpg",
+    alt: "Himalayan pink salt cooking slabs and natural salt blocks",
+    applications: ["BBQ & stovetop searing", "Chilled sushi & dessert serving", "Salt wall construction"],
+    packagingOptions: ["Shrink-wrapped individual blocks", "Foam-lined export cartons", "Palletized crates"],
+    grades: ["8×8×2 in Grill Slab", "12×8×2 in Chef Block", "8×4×1 in Wall Tile"],
+  },
+  {
+    slug: "salt-lamps-decor",
+    categoryKey: "lamp-bowl",
+    group: "lamps-decor",
+    groupLabel: "Salt Lamps & Décor",
+    title: "Salt Lamps, Bowls & Candle Holders",
+    shortDescription: "Bring warm amber wellness and beauty to any space.",
+    fullDescription:
+      "Hand-carved natural salt lamps, fire-bowl chunk lamps, and multi-tea-light candle holders fitted on polished wood bases with certified electrical cords.",
+    image: "/images/7028658725918ea50cec64b99b0ac7a3.jpg",
+    alt: "Glowing hand-carved pink Himalayan salt lamp with candle",
+    applications: ["Home & hospitality décor", "Wellness studios", "Retail giftware"],
+    packagingOptions: ["Individual color gift boxes", "Master export cartons", "Custom-fitted foam inserts"],
+    grades: ["2–3 kg / 3–5 kg / 5–7 kg", "Salt Lamp Bowls", "1–3 Hole Candle Holders"],
+  },
+  {
+    slug: "crafted-shape-salt-lamps",
+    categoryKey: "mushroom-lamp",
+    group: "lamps-decor",
+    groupLabel: "Salt Lamps & Décor",
+    title: "Crafted Shape & Animal Salt Lamps",
+    shortDescription: "Sculpted mushroom, Christmas tree, globe & animal lamps.",
+    fullDescription:
+      "Artisan-carved specialty salt lamps in signature shapes—Mushroom, Christmas Tree, Diamond, Flower, Tear-Drop, Football, Globe, and carved animals (Elephant, Dog, Lion).",
+    image: "/images/animal salt lamp.jpg",
+    alt: "Hand-carved Himalayan animal salt lamp",
+    applications: ["Boutique giftware", "Children's night lights", "Interior accent lighting"],
+    packagingOptions: ["Protective inner boxes", "UL/CE/UK cord options", "Master cartons"],
+    grades: ["Mushroom & Christmas Tree", "Diamond, Flower & Globe", "Carved Animal Series"],
+  },
+  {
+    slug: "bath-spa-salt",
+    categoryKey: "bath-salt",
+    group: "wellness-spa",
+    groupLabel: "Wellness, Spa & Livestock",
+    title: "Natural Bath Salt Chunks & Massage",
+    shortDescription: "Relax, exfoliate, and rejuvenate naturally.",
+    fullDescription:
+      "Pure Himalayan bath salt chunks, sole crystals, and smooth-polished massage stones crafted for spas, resorts, and personal-care formulators.",
+    image: "/images/Bath & Spa Salt.jpg",
+    alt: "Pink Himalayan bath salt crystals and spa accessories",
+    applications: ["Mineral bath soaks", "Warm salt stone massage", "Body scrubs & spas"],
+    packagingOptions: ["1 kg – 5 kg spa tubs", "25 kg bulk sacks", "Private-label pouches"],
+    grades: ["Bath Chunks (1–3 cm)", "Fine Exfoliating", "Polished Massage Stones"],
+  },
+  {
+    slug: "animal-lick-salt",
+    categoryKey: "animal-licks",
+    group: "livestock-oem",
+    groupLabel: "Wellness, Spa & Livestock",
+    title: "Animal Salt Licks Products",
+    shortDescription: "Essential trace-mineral nutrition for livestock.",
+    fullDescription:
+      "Dense, weather-resistant natural Himalayan salt lick blocks and rope-hung cylinders for cattle, horses, sheep, and wildlife.",
+    image: "/images/Animal Lick Salt.jpg",
+    alt: "Natural rough-cut pink Himalayan mineral salt lick blocks",
+    applications: ["Dairy & beef cattle", "Equine nutrition", "Pasture & stable mineral supply"],
+    packagingOptions: ["2–3 kg rope-hung blocks", "5 kg & 10 kg blocks", "Palletized export crates"],
+    grades: ["Natural Raw Lumps", "Drilled Cylinder Licks", "Compressed Mineral Blocks"],
+  },
+  {
+    slug: "private-label",
+    categoryKey: "private-label",
+    group: "livestock-oem",
+    groupLabel: "Wellness, Spa & Livestock",
+    title: "Private Label & OEM Packaging",
+    shortDescription: "Customized export solutions for your brand.",
+    fullDescription:
+      "End-to-end OEM and private-label packaging from our in-house packing unit and QC department—supporting custom pouches, glass/PET grinders, and retail cartons.",
+    image: "/images/private-label.jpg",
+    alt: "Row of retail stand-up pouches filled with Himalayan salt for private label export",
+    applications: ["Supermarket private brands", "E-commerce wellness brands", "Specialty spice lines"],
+    packagingOptions: ["Stand-up gusset pouches", "Glass & PET grinders", "Kraft canisters"],
+    grades: ["Custom blends", "Pink, White, or Black salt", "Export-ready barcoding"],
+  },
+];
