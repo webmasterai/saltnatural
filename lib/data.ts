@@ -144,7 +144,7 @@ export const PRODUCTS: ProductItem[] = [
     shortDescription: "Distinctive kiln-fired mineral salt with bold aroma.",
     fullDescription:
       "Traditional Himalayan black salt granules and powder prized for culinary spice blends, vegan egg-flavor formulations, and digestive wellness applications.",
-    image: "/images/black salt.jpg",
+    image: "/images/black-salt.jpg",
     alt: "Himalayan black color salt (Kala Namak) mineral crystals",
     applications: ["Spice & masala blends", "Vegan culinary seasoning", "Food processing"],
     packagingOptions: ["25 kg moisture-barrier bags", "Retail pouches", "Bulk drums"],
@@ -159,7 +159,7 @@ export const PRODUCTS: ProductItem[] = [
     shortDescription: "Dense pink salt grilling blocks and culinary platters.",
     fullDescription:
       "Hand-cut, food-safe Himalayan salt cooking slabs and serving tiles that retain high heat for searing seafood, steaks, and vegetables or chilling desserts.",
-    image: "/images/Salt Cooking Slabs & Natural Slabs.jpg",
+    image: "/images/salt-cooking-slabs.jpg",
     alt: "Himalayan pink salt cooking slabs and natural salt blocks",
     applications: ["BBQ & stovetop searing", "Chilled sushi & dessert serving", "Salt wall construction"],
     packagingOptions: ["Shrink-wrapped individual blocks", "Foam-lined export cartons", "Palletized crates"],
@@ -189,7 +189,7 @@ export const PRODUCTS: ProductItem[] = [
     shortDescription: "Sculpted mushroom, Christmas tree, globe & animal lamps.",
     fullDescription:
       "Artisan-carved specialty salt lamps in signature shapes—Mushroom, Christmas Tree, Diamond, Flower, Tear-Drop, Football, Globe, and carved animals (Elephant, Dog, Lion).",
-    image: "/images/animal salt lamp.jpg",
+    image: "/images/animal-salt-lamp.jpg",
     alt: "Hand-carved Himalayan animal salt lamp",
     applications: ["Boutique giftware", "Children's night lights", "Interior accent lighting"],
     packagingOptions: ["Protective inner boxes", "UL/CE/UK cord options", "Master cartons"],
@@ -204,7 +204,7 @@ export const PRODUCTS: ProductItem[] = [
     shortDescription: "Relax, exfoliate, and rejuvenate naturally.",
     fullDescription:
       "Pure Himalayan bath salt chunks, sole crystals, and smooth-polished massage stones crafted for spas, resorts, and personal-care formulators.",
-    image: "/images/Bath & Spa Salt.jpg",
+    image: "/images/bath-and-spa-salt.jpg",
     alt: "Pink Himalayan bath salt crystals and spa accessories",
     applications: ["Mineral bath soaks", "Warm salt stone massage", "Body scrubs & spas"],
     packagingOptions: ["1 kg – 5 kg spa tubs", "25 kg bulk sacks", "Private-label pouches"],
@@ -219,7 +219,7 @@ export const PRODUCTS: ProductItem[] = [
     shortDescription: "Essential trace-mineral nutrition for livestock.",
     fullDescription:
       "Dense, weather-resistant natural Himalayan salt lick blocks and rope-hung cylinders for cattle, horses, sheep, and wildlife.",
-    image: "/images/Animal Lick Salt.jpg",
+    image: "/images/animal-lick-salt-new.jpg",
     alt: "Natural rough-cut pink Himalayan mineral salt lick blocks",
     applications: ["Dairy & beef cattle", "Equine nutrition", "Pasture & stable mineral supply"],
     packagingOptions: ["2–3 kg rope-hung blocks", "5 kg & 10 kg blocks", "Palletized export crates"],

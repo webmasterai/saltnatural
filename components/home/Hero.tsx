@@ -10,7 +10,7 @@ const HERO_SLIDES: HeroSlide[] = [
     bottomTitle: "Himalayan Origin",
     bottomSubtitle:
       "Pure pink salt crystals sourced from the foothills of the Himalayas.",
-    image: "/images/crousel 1.jfif",
+    image: "/images/crousel-1.jfif",
     alt: "Pink Himalayan salt crystals in a brass scoop with snow-capped Himalayan mountains",
   },
   {

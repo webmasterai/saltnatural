@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Natural Salt — Artisanal Salt Store</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>Natural Salt</h1>
+      <p class="tagline">Unrefined sea, rock, flaky, and infused salts harvested for everyday cooking and finishing.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <search aria-labelledby="filter-heading">
+      <div class="filter-header">
+        <h2 id="filter-heading">Find Your Salt</h2>
+        <p id="agent-status" class="agent-status" aria-live="polite" hidden></p>
+      </div>
+
+      <form id="salt-filter-form" method="GET" aria-labelledby="filter-heading" toolname="search-salt-products"
+        tooldescription="Search and filter Natural Salt products in the store catalog" toolautosubmit>
+        <div class="form-grid">
+          <div class="field">
+            <label for="search-query">Search by name</label>
+            <input type="search" id="search-query" name="query" placeholder="e.g., Himalayan, Flaky, Smoked"
+              autocorrect="off" autocapitalize="none" spellcheck="false"
+              toolparamdescription="Product name or keyword, e.g., Himalayan, flaky, smoked">
+          </div>
+
+          <div class="field">
+            <label for="category">Category</label>
+            <select id="category" name="category">
+              <option value="all">All categories</option>
+              <option value="sea-salt">Sea Salt</option>
+              <option value="rock-salt">Rock &amp; Pink Salt</option>
+              <option value="flaky-salt">Flaky &amp; Finishing Salt</option>
+              <option value="smoked-infused">Smoked &amp; Infused</option>
+              <option value="bath-spa">Bath &amp; Spa Salt</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="max-price">Max price (USD)</label>
+            <input type="number" id="max-price" name="maxPrice" min="0" step="0.50" inputmode="decimal"
+              placeholder="Any price" aria-describedby="max-price-error"
+              toolparamdescription="Maximum product price in USD, e.g., 18">
+            <span id="max-price-error" class="field-error" aria-live="polite"></span>
+          </div>
+
+          <div class="field">
+            <label for="sort-by">Sort by</label>
+            <select id="sort-by" name="sortBy">
+              <option value="featured">Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="name-asc">Name: A to Z</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn-primary">Apply Filters</button>
+          <button type="button" id="reset-filters" class="btn-secondary">Reset</button>
+        </div>
+      </form>
+    </search>
+
+    <section class="results-section" aria-labelledby="results-heading">
+      <div class="results-bar">
+        <h2 id="results-heading">Catalog</h2>
+        <p id="results-count" class="results-count" aria-live="polite"></p>
+      </div>
+      <div id="product-grid" class="product-grid"></div>
+    </section>
+  </main>
+</body>
+
+</html>

@@ -41,7 +41,7 @@ export default async function ContactPage({ searchParams }: ContactPageProps) {
       <section className="relative overflow-hidden bg-[#141414] py-16 text-white sm:py-20">
         <div className="pointer-events-none absolute inset-0" aria-hidden="true">
           <Image
-            src="/images/crousel 1.jfif"
+            src="/images/crousel-1.jfif"
             alt=""
             fill
             priority

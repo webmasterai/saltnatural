@@ -6,7 +6,7 @@ export function VisionSection() {
       className="relative overflow-hidden bg-black bg-cover bg-center bg-fixed py-20 sm:py-24"
       style={{
         backgroundImage:
-          'url("/images/To%20be%20the%20world%27s%20most%20trusted%20supplier%20of%20Himalayan%20Salt..jpg")',
+          'url("/images/khewra-vision-bg.jpg")',
       }}
     >
       <div

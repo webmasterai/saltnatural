@@ -62,7 +62,7 @@ const WELLNESS_LINES = [
   {
     title: "Natural Bath Salt Chunks & Massage",
     description: "Unrefined crystals and smooth-polished massage stones for spa treatments.",
-    image: "/images/Bath & Spa Salt.jpg",
+    image: "/images/bath-and-spa-salt.jpg",
     href: "/products?category=bath-salt",
   },
   {
@@ -74,7 +74,7 @@ const WELLNESS_LINES = [
   {
     title: "Architectural Salt Slabs & Bricks",
     description: "Dense pink salt blocks and wall tiles for halotherapy rooms and saunas.",
-    image: "/images/Salt Cooking Slabs & Natural Slabs.jpg",
+    image: "/images/salt-cooking-slabs.jpg",
     href: "/products?category=cooking-slabs",
   },
 ];
@@ -203,7 +203,7 @@ export default function MedicalBenefitsPage() {
             <div className="lg:col-span-7">
               <div className="relative aspect-[16/10] w-full overflow-hidden border border-neutral-200 shadow-md">
                 <Image
-                  src="/images/Breathe Wellness, Live Better.jpg"
+                  src="/images/breathe-wellness-live-better.jpg"
                   alt="Himalayan salt therapy room with backlit pink salt brick walls"
                   fill
                   priority

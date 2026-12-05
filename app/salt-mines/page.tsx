@@ -166,7 +166,7 @@ export default function SaltMinesPage() {
           <div className="lg:col-span-6">
             <div className="relative aspect-[16/10] w-full overflow-hidden border border-neutral-200 shadow-sm">
               <Image
-                src="/images/To be the world's most trusted supplier of Himalayan Salt..jpg"
+                src="/images/khewra-vision-bg.jpg"
                 alt="Himalayan rock salt extraction and loading at Khewra"
                 fill
                 sizes="(max-width: 1024px) 100vw, 50vw"

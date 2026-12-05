@@ -8,7 +8,7 @@ export function SaltTherapy() {
         <div className="lg:col-span-7">
           <div className="relative aspect-[16/10] w-full overflow-hidden border border-neutral-200 shadow-md">
             <Image
-              src="/images/Breathe Wellness, Live Better.jpg"
+              src="/images/breathe-wellness-live-better.jpg"
               alt="Serene Himalayan salt therapy room with glowing pink salt brick walls and lounge chairs"
               fill
               sizes="(max-width: 1024px) 100vw, 58vw"
