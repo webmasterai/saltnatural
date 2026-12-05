@@ -36,6 +36,7 @@ export function Header() {
   }, []);
 
   return (
+    <>
     <header
       ref={headerRef}
       onMouseLeave={() => setMegaOpen(false)}
@@ -218,11 +219,13 @@ export function Header() {
         </div>
       )}
 
-      <MobileMenu
-        isOpen={mobileOpen}
-        onClose={() => setMobileOpen(false)}
-        pathname={pathname}
-      />
     </header>
+
+    <MobileMenu
+      isOpen={mobileOpen}
+      onClose={() => setMobileOpen(false)}
+      pathname={pathname}
+    />
+    </>
   );
 }

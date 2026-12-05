@@ -18,6 +18,9 @@ export function MobileMenu({ isOpen, onClose, pathname }: MobileMenuProps) {
   useEffect(() => {
     if (!isOpen) return;
 
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+
     const handleKeyDown = (event: KeyboardEvent) => {
       if (event.key === "Escape") {
         onClose();
@@ -25,7 +28,10 @@ export function MobileMenu({ isOpen, onClose, pathname }: MobileMenuProps) {
     };
 
     document.addEventListener("keydown", handleKeyDown);
-    return () => document.removeEventListener("keydown", handleKeyDown);
+    return () => {
+      document.body.style.overflow = previousOverflow;
+      document.removeEventListener("keydown", handleKeyDown);
+    };
   }, [isOpen, onClose]);
 
   if (!isOpen) return null;
@@ -43,7 +49,7 @@ export function MobileMenu({ isOpen, onClose, pathname }: MobileMenuProps) {
         aria-hidden="true"
       />
 
-      <nav className="fixed inset-y-0 right-0 flex w-full max-w-[85vw] flex-col bg-white shadow-xl sm:max-w-xs">
+      <nav className="fixed inset-y-0 right-0 flex h-dvh w-full max-w-[85vw] flex-col bg-white shadow-xl sm:max-w-xs">
         <div className="flex items-center justify-between border-b border-neutral-200 px-5 py-3.5">
           <Image
             src="/images/natural-salt-logo.png"
