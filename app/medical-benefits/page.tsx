@@ -166,7 +166,7 @@ export default function MedicalBenefitsPage() {
                 <span>Salt Room Therapy &amp; Halotherapy</span>
               </p>
 
-              <h1 className="mt-3 font-serif text-4xl leading-[1.08] font-bold tracking-tight text-[#2B2B2B] sm:text-5xl">
+              <h1 className="mt-3 font-serif text-3xl leading-[1.1] font-bold tracking-tight text-[#2B2B2B] sm:text-5xl">
                 Breathe Wellness,
                 <span className="block text-[#EF5B3F]">Live Better</span>
               </h1>

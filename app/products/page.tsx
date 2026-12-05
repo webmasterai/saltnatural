@@ -53,7 +53,7 @@ export default async function ProductsPage({ searchParams }: ProductsPageProps) 
               <span className="h-0.5 w-6 bg-[#EF5B3F]" aria-hidden="true" />
               <span>Export Catalog</span>
             </p>
-            <h1 className="mt-3 font-serif text-4xl leading-[1.08] font-bold tracking-tight text-white uppercase sm:text-5xl">
+            <h1 className="mt-3 font-serif text-3xl leading-[1.1] font-bold tracking-tight text-white uppercase sm:text-5xl">
               Salt Natural Products
             </h1>
             <p className="mt-4 max-w-2xl text-base leading-relaxed text-neutral-200 sm:text-lg">

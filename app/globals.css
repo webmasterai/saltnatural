@@ -16,6 +16,11 @@
     scroll-behavior: smooth;
     color: var(--color-brand-body);
     background-color: #ffffff;
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
   }
 
   @media (prefers-reduced-motion: reduce) {

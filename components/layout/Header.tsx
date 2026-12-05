@@ -52,7 +52,7 @@ export function Header() {
             width={105}
             height={61}
             priority
-            className="h-11 w-auto object-contain"
+            className="h-9 w-auto object-contain sm:h-11"
           />
         </Link>
 

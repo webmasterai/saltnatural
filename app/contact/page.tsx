@@ -69,7 +69,7 @@ export default async function ContactPage({ searchParams }: ContactPageProps) {
               <span className="h-0.5 w-6 bg-[#EF5B3F]" aria-hidden="true" />
               <span>Global Export &amp; B2B Desk</span>
             </p>
-            <h1 className="mt-3 font-serif text-4xl leading-[1.08] font-bold tracking-tight text-white sm:text-5xl">
+            <h1 className="mt-3 font-serif text-3xl leading-[1.1] font-bold tracking-tight text-white sm:text-5xl">
               Partner With Natural Salt
             </h1>
             <p className="mt-4 max-w-2xl text-base leading-relaxed text-neutral-200 sm:text-lg">
@@ -193,7 +193,7 @@ export default async function ContactPage({ searchParams }: ContactPageProps) {
             <iframe
               title="Map of Khewra Salt Mines, Pind Dadan Khan, Punjab, Pakistan"
               src="https://www.openstreetmap.org/export/embed.html?bbox=72.9700%2C32.6150%2C73.0400%2C32.6650&layer=mapnik&marker=32.6410%2C73.0080"
-              className="h-[360px] w-full border-0 sm:h-[420px]"
+              className="h-[280px] w-full border-0 sm:h-[420px]"
               loading="lazy"
             />
           </div>

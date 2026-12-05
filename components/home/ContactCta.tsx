@@ -20,7 +20,7 @@ export function ContactCta() {
 
         <Link
           href="/contact#inquiry"
-          className="inline-flex shrink-0 items-center justify-center gap-2 bg-white px-7 py-3.5 text-base font-semibold text-[#141414] shadow-sm transition-colors duration-200 hover:bg-[#141414] hover:text-white focus-visible:outline-3 focus-visible:outline-white focus-visible:outline-offset-2"
+          className="inline-flex w-full shrink-0 items-center justify-center gap-2 bg-white px-7 py-3.5 text-base font-semibold text-[#141414] shadow-sm transition-colors duration-200 hover:bg-[#141414] hover:text-white focus-visible:outline-3 focus-visible:outline-white focus-visible:outline-offset-2 sm:w-auto"
         >
           <span>Start an Inquiry</span>
           <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />

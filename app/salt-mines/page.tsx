@@ -94,7 +94,7 @@ export default function SaltMinesPage() {
           <p className="text-xs font-bold tracking-[0.16em] text-[#EF5B3F] uppercase">
             Khewra Salt Mines &bull; Pakistan
           </p>
-          <h1 className="mt-2 font-serif text-4xl font-bold tracking-tight text-white sm:text-5xl">
+          <h1 className="mt-2 font-serif text-3xl font-bold tracking-tight text-white sm:text-5xl">
             Khewra Salt Mines
           </h1>
           <p className="mt-3 max-w-2xl text-base leading-relaxed text-neutral-200 sm:text-lg">
@@ -176,7 +176,7 @@ export default function SaltMinesPage() {
 
             {/* 50/50 Conservation Ratio Bar */}
             <div className="mt-6 border border-neutral-200 bg-white p-5">
-              <div className="flex items-center justify-between text-xs font-bold tracking-wider uppercase">
+              <div className="flex flex-wrap items-center justify-between gap-2 text-xs font-bold tracking-wider uppercase">
                 <span className="text-[#EF5B3F]">50% Extracted Seam</span>
                 <span className="text-[#2B2B2B]">50% Structural Salt Pillars</span>
               </div>

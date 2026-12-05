@@ -128,7 +128,7 @@ export default function AboutPage() {
               <span>Natural Salt Company</span>
             </p>
 
-            <h1 className="mt-3 font-serif text-4xl leading-[1.08] font-bold tracking-tight text-white sm:text-5xl lg:text-6xl">
+            <h1 className="mt-3 font-serif text-3xl leading-[1.1] font-bold tracking-tight text-white sm:text-5xl lg:text-6xl">
               Crafted in Khewra.
               <span className="block text-[#EF5B3F]">Exported Worldwide.</span>
             </h1>
@@ -387,7 +387,7 @@ export default function AboutPage() {
                 <Link
                   key={item.slug}
                   href={`/products#${item.slug}`}
-                  className={`group relative flex min-h-[260px] flex-col justify-end overflow-hidden bg-[#141414] ${spanClass}`}
+                  className={`group relative flex min-h-[220px] flex-col justify-end overflow-hidden bg-[#141414] sm:min-h-[260px] ${spanClass}`}
                 >
                   <Image
                     src={item.image}

@@ -43,7 +43,7 @@ export function MobileMenu({ isOpen, onClose, pathname }: MobileMenuProps) {
         aria-hidden="true"
       />
 
-      <nav className="fixed inset-y-0 right-0 flex w-full max-w-xs flex-col bg-white shadow-xl">
+      <nav className="fixed inset-y-0 right-0 flex w-full max-w-[85vw] flex-col bg-white shadow-xl sm:max-w-xs">
         <div className="flex items-center justify-between border-b border-neutral-200 px-5 py-3.5">
           <Image
             src="/images/natural-salt-logo.png"

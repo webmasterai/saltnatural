@@ -109,7 +109,7 @@ export function HeroCarousel({ slides }: HeroCarouselProps) {
       onKeyDown={handleKeyDown}
       onTouchStart={handleTouchStart}
       onTouchEnd={handleTouchEnd}
-      className="relative flex min-h-[560px] flex-col justify-between overflow-hidden bg-[#141414] text-white focus-visible:outline-3 focus-visible:outline-[#EF5B3F] focus-visible:outline-offset-[-3px] sm:min-h-[640px] lg:min-h-[720px]"
+      className="relative flex min-h-[500px] flex-col justify-between overflow-hidden bg-[#141414] text-white focus-visible:outline-3 focus-visible:outline-[#EF5B3F] focus-visible:outline-offset-[-3px] sm:min-h-[620px] lg:min-h-[720px]"
     >
       {/* Background Slides */}
       <div className="pointer-events-none absolute inset-0" aria-hidden="true">
@@ -141,25 +141,25 @@ export function HeroCarousel({ slides }: HeroCarouselProps) {
       </div>
 
       {/* Main Left-Aligned Content */}
-      <div className="relative z-10 mx-auto flex w-full max-w-7xl flex-1 items-center px-4 pt-20 pb-12 sm:px-6 lg:px-8">
-        <div className="max-w-2xl" aria-live="polite">
-          <p className="mb-3 inline-flex items-center gap-2.5 text-xs font-bold tracking-[0.18em] text-[#EF5B3F] uppercase">
+      <div className="relative z-10 mx-auto flex w-full max-w-7xl flex-1 items-center px-4 pt-12 pb-10 sm:px-6 sm:pt-20 sm:pb-12 lg:px-8">
+        <div className="max-w-2xl min-w-0" aria-live="polite">
+          <p className="mb-2.5 inline-flex items-center gap-2.5 text-xs font-bold tracking-[0.16em] text-[#EF5B3F] uppercase sm:mb-3 sm:tracking-[0.18em]">
             <span className="h-0.5 w-6 bg-[#EF5B3F]" aria-hidden="true" />
             <span>Natural Salt &bull; Slide {currentSlide.number}</span>
           </p>
 
-          <h1 className="font-serif text-3xl leading-[1.12] font-bold tracking-tight text-white uppercase sm:text-5xl lg:text-6xl">
+          <h1 className="font-serif text-2xl leading-[1.15] font-bold tracking-tight text-white uppercase sm:text-5xl lg:text-6xl">
             {currentSlide.heading}
           </h1>
 
-          <p className="mt-4 max-w-xl text-base leading-relaxed text-neutral-100/95 sm:text-lg">
+          <p className="mt-3 max-w-xl text-sm leading-relaxed text-neutral-100/95 sm:mt-4 sm:text-lg">
             {currentSlide.description}
           </p>
 
-          <div className="mt-8">
+          <div className="mt-6 sm:mt-8">
             <Link
               href={currentSlide.ctaHref}
-              className="inline-flex items-center gap-2.5 bg-[#EF5B3F] px-7 py-3.5 text-sm font-semibold text-white shadow-md transition-colors duration-200 hover:bg-[#B5653A] focus-visible:outline-3 focus-visible:outline-white focus-visible:outline-offset-2 sm:text-base"
+              className="inline-flex items-center gap-2.5 bg-[#EF5B3F] px-6 py-3 text-sm font-semibold text-white shadow-md transition-colors duration-200 hover:bg-[#B5653A] focus-visible:outline-3 focus-visible:outline-white focus-visible:outline-offset-2 sm:px-7 sm:py-3.5 sm:text-base"
             >
               <span>{currentSlide.ctaLabel}</span>
               <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
@@ -172,15 +172,15 @@ export function HeroCarousel({ slides }: HeroCarouselProps) {
       <div className="relative z-10 border-t border-white/15 bg-[#141414]/45 backdrop-blur-xs">
         <div className="mx-auto flex max-w-7xl flex-col gap-5 px-4 py-5 sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
           {/* Bottom-Left Slide Number & Title */}
-          <div className="flex items-center gap-4">
-            <span className="font-serif text-3xl font-bold tracking-tight text-white sm:text-4xl">
+          <div className="flex min-w-0 items-center gap-3 sm:gap-4">
+            <span className="shrink-0 font-serif text-2xl font-bold tracking-tight text-white sm:text-4xl">
               {currentSlide.number}.
             </span>
-            <div className="border-l border-white/25 pl-4">
-              <p className="text-sm font-bold text-white sm:text-base">
+            <div className="min-w-0 border-l border-white/25 pl-3 sm:pl-4">
+              <p className="truncate text-sm font-bold text-white sm:text-base">
                 {currentSlide.bottomTitle}
               </p>
-              <p className="mt-0.5 text-xs text-neutral-200/90 sm:text-sm">
+              <p className="mt-0.5 line-clamp-2 text-xs text-neutral-200/90 sm:text-sm">
                 {currentSlide.bottomSubtitle}
               </p>
             </div>

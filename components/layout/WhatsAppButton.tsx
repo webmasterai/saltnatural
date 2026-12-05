@@ -5,7 +5,7 @@ export function WhatsAppButton() {
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Chat with Natural Salt on WhatsApp"
-      className="fixed right-5 bottom-5 z-40 inline-flex h-13 w-13 items-center justify-center rounded-full bg-[#25D366] text-white shadow-lg transition-transform duration-200 hover:scale-105 hover:bg-[#1ebe5d] focus-visible:outline-3 focus-visible:outline-[#EF5B3F] focus-visible:outline-offset-2"
+      className="fixed right-4 bottom-4 z-40 inline-flex h-12 w-12 items-center justify-center rounded-full bg-[#25D366] text-white shadow-lg transition-transform duration-200 hover:scale-105 hover:bg-[#1ebe5d] focus-visible:outline-3 focus-visible:outline-[#EF5B3F] focus-visible:outline-offset-2 sm:right-5 sm:bottom-5 sm:h-13 sm:w-13"
     >
       <svg
         viewBox="0 0 24 24"
