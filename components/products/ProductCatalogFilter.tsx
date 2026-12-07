@@ -16,7 +16,7 @@ const GROUP_TABS: { id: "all" | ProductGroup; label: string }[] = [
   { id: "edible-mineral", label: "Edible & Mineral Salts" },
   { id: "lamps-decor", label: "Salt Lamps & Décor" },
   { id: "wellness-spa", label: "Bath & Spa" },
-  { id: "livestock-oem", label: "Livestock & Private Label" },
+  { id: "livestock-oem", label: "Livestock" },
 ];
 
 const CATEGORY_ALIASES: Record<string, string> = {
@@ -43,7 +43,6 @@ const CATEGORY_ALIASES: Record<string, string> = {
   "salt-ball": "salt-ball",
   "salt-crystal-bean-egg": "salt-crystal-bean-egg",
   "animal-licks": "animal-licks",
-  "private-label": "private-label",
 };
 
 export function ProductCatalogFilter({

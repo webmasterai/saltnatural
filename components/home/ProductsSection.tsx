@@ -6,7 +6,7 @@ const HOMEPAGE_SLUGS = new Set([
   "himalayan-rock-salt",
   "crystal-white-table-salt",
   "salt-lamps-decor",
-  "private-label",
+  "salt-cooking-slabs",
   "bath-spa-salt",
   "animal-lick-salt",
 ]);

@@ -73,7 +73,6 @@ export const PRODUCT_MEGA_MENU: MegaMenuColumn[] = [
       { label: "Salt Crystal (Bean & Egg Size)", href: "/products?category=salt-crystal-bean-egg" },
       { label: "Salt Massage", href: "/products?category=salt-massage" },
       { label: "Animal Salt Licks Products", href: "/products?category=animal-licks" },
-      { label: "Private Label & OEM", href: "/products?category=private-label" },
     ],
   },
 ];
@@ -383,20 +382,5 @@ export const PRODUCTS: ProductItem[] = [
     applications: ["Dairy & beef cattle", "Equine nutrition", "Pasture & stable mineral supply"],
     packagingOptions: ["2–3 kg rope-hung blocks", "5 kg & 10 kg blocks", "Palletized export crates"],
     grades: ["Natural Raw Lumps", "Drilled Cylinder Licks", "Compressed Mineral Blocks"],
-  },
-  {
-    slug: "private-label",
-    categoryKey: "private-label",
-    group: "livestock-oem",
-    groupLabel: "Wellness, Spa & Livestock",
-    title: "Private Label & OEM Packaging",
-    shortDescription: "Customized export solutions for your brand.",
-    fullDescription:
-      "End-to-end OEM and private-label packaging from our in-house packing unit and QC department—supporting custom pouches, glass/PET grinders, and retail cartons.",
-    image: "/images/private-label.jpg",
-    alt: "Row of retail stand-up pouches filled with Himalayan salt for private label export",
-    applications: ["Supermarket private brands", "E-commerce wellness brands", "Specialty spice lines"],
-    packagingOptions: ["Stand-up gusset pouches", "Glass & PET grinders", "Kraft canisters"],
-    grades: ["Custom blends", "Pink, White, or Black salt", "Export-ready barcoding"],
   },
 ];
