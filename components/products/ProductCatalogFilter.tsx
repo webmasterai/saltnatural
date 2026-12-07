@@ -21,6 +21,8 @@ const GROUP_TABS: { id: "all" | ProductGroup; label: string }[] = [
 
 const CATEGORY_ALIASES: Record<string, string> = {
   "rock-salt": "rock-salt",
+  "light-pink-salt": "light-pink-salt",
+  "white-crystal-granules": "white-crystal-granules",
   "dark-pink-granules": "dark-pink-granules",
   "dark-pink-fine": "dark-pink-fine",
   "black-salt-fine": "black-salt-fine",
@@ -28,13 +30,18 @@ const CATEGORY_ALIASES: Record<string, string> = {
   "black-salt": "black-salt",
   "cooking-slabs": "cooking-slabs",
   "salt-slab": "cooking-slabs",
+  "natural-salt-tile": "natural-salt-tile",
   "christmas-tree-lamp": "mushroom-lamp",
   "mushroom-lamp": "mushroom-lamp",
   "animal-lamps": "mushroom-lamp",
   "lamp-bowl": "lamp-bowl",
   "candle-holders": "lamp-bowl",
+  "salt-oil-burners": "salt-oil-burners",
+  "salt-t-light": "salt-t-light",
   "bath-salt": "bath-salt",
   "salt-massage": "bath-salt",
+  "salt-ball": "salt-ball",
+  "salt-crystal-bean-egg": "salt-crystal-bean-egg",
   "animal-licks": "animal-licks",
   "private-label": "private-label",
 };
