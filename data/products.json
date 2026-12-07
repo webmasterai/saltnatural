@@ -1,0 +1,655 @@
+[
+  {
+    "slug": "himalayan-rock-salt",
+    "categoryKey": "rock-salt",
+    "group": "edible-mineral",
+    "groupLabel": "Edible & Mineral Salts",
+    "title": "Himalayan Rock Salt Dark Pink (Raw)",
+    "shortDescription": "Natural and unrefined salt in its purest form.",
+    "fullDescription": "Natural Salt is a leading manufacturer and global exporter of pure Himalayan rock salt. Sourced directly from the Himalayan Salt Range, our raw salt is carefully sorted, cleaned, washed, and crafted into over 100 shapes and sizes at our modern facility—including custom rock salt lamps, tea-light holders, bath salts, and edible crystals ready for worldwide shipment.",
+    "image": "/images/himalayan-rock-salt-dark-pink-raw.jpg",
+    "alt": "Raw dark pink Himalayan rock salt crystals",
+    "gallery": [
+      "/images/rock-salt-detail.jpg",
+      "/images/himalayan-rock-salt-dark-pink-raw.jpg"
+    ],
+    "applications": [
+      "Culinary seasoning",
+      "Grinder refills",
+      "Food manufacturing"
+    ],
+    "packagingOptions": [
+      "25 kg PP/Kraft bags",
+      "500 g – 1 kg retail pouches",
+      "1 MT jumbo totes"
+    ],
+    "grades": [
+      "Fine (20–50 mesh)",
+      "Coarse (2–5 mm)",
+      "Raw Lumps (2–5 cm)"
+    ]
+  },
+  {
+    "slug": "light-pink-salt",
+    "categoryKey": "light-pink-salt",
+    "group": "edible-mineral",
+    "groupLabel": "Edible & Mineral Salts",
+    "title": "Light Pink Salt",
+    "shortDescription": "Delicate light-pink Himalayan salt crystals for culinary use.",
+    "fullDescription": "Naturally light-pink Himalayan salt harvested from pure Khewra seams, offering a clean mineral profile for everyday cooking, foodservice, and retail grinders.",
+    "image": "/images/light-pink-salt.jpg",
+    "alt": "Light pink Himalayan salt crystals",
+    "applications": [
+      "Culinary seasoning",
+      "Grinder refills",
+      "Retail spice lines"
+    ],
+    "packagingOptions": [
+      "25 kg PP/Kraft bags",
+      "500 g – 1 kg retail pouches",
+      "1 MT jumbo totes"
+    ],
+    "grades": [
+      "Fine (20–50 mesh)",
+      "Granules (2–5 mm)",
+      "Raw Chunks"
+    ]
+  },
+  {
+    "slug": "white-crystal-granules",
+    "categoryKey": "white-crystal-granules",
+    "group": "edible-mineral",
+    "groupLabel": "Edible & Mineral Salts",
+    "title": "White Crystal Granules",
+    "shortDescription": "Translucent white Himalayan salt granules for grinders & industry.",
+    "fullDescription": "Clean, translucent white Himalayan salt granules sieved to uniform coarse sizes for tabletop grinders, brine preparation, and specialty food manufacturing.",
+    "image": "/images/white-crystal-granules.jpg",
+    "alt": "White Himalayan crystal salt granules",
+    "applications": [
+      "Grinder refills",
+      "Gourmet cooking",
+      "Brine & food processing"
+    ],
+    "packagingOptions": [
+      "25 kg export bags",
+      "Retail pouches",
+      "1 MT jumbo totes"
+    ],
+    "grades": [
+      "2–5 mm Granules",
+      "1–2 mm Medium",
+      "Custom Mesh"
+    ]
+  },
+  {
+    "slug": "dark-pink-salt-granules",
+    "categoryKey": "dark-pink-granules",
+    "group": "edible-mineral",
+    "groupLabel": "Edible & Mineral Salts",
+    "title": "Dark Pink Salt Granules",
+    "shortDescription": "Coarse 2–5 mm dark pink Himalayan salt granules.",
+    "fullDescription": "Uniformly sieved dark pink Himalayan rock salt granules ideal for pepper/salt grinders, gourmet food manufacturing, and bulk export packaging.",
+    "image": "/images/dark-pink-salt-granules.jpg",
+    "alt": "Dark pink Himalayan salt granules in bulk packaging",
+    "applications": [
+      "Grinder refills",
+      "Food manufacturing",
+      "Culinary seasoning"
+    ],
+    "packagingOptions": [
+      "25 kg PP/Kraft bags",
+      "500 g – 1 kg retail pouches",
+      "1 MT jumbo totes"
+    ],
+    "grades": [
+      "Coarse (2–5 mm)",
+      "Medium (1–2 mm)",
+      "Custom Sieved Mesh"
+    ]
+  },
+  {
+    "slug": "dark-pink-salt-fine",
+    "categoryKey": "dark-pink-fine",
+    "group": "edible-mineral",
+    "groupLabel": "Edible & Mineral Salts",
+    "title": "Dark Pink Salt Fine",
+    "shortDescription": "Finely milled 20–50 mesh dark pink Himalayan salt.",
+    "fullDescription": "Smoothly ground dark pink Himalayan rock salt milled to fine table and food-processing grades for everyday seasoning, bakeries, and private-label shakers.",
+    "image": "/images/dark-pink-salt-fine.jpg",
+    "alt": "Fine milled dark pink Himalayan salt pouring from a scoop",
+    "applications": [
+      "Tabletop shakers",
+      "Bakery & food processing",
+      "Spice blending"
+    ],
+    "packagingOptions": [
+      "25 kg PP/Kraft bags",
+      "500 g – 1 kg retail pouches",
+      "1 MT jumbo totes"
+    ],
+    "grades": [
+      "Extra Fine (30–50 mesh)",
+      "Fine Table Grade (20–50 mesh)",
+      "Custom Mesh"
+    ]
+  },
+  {
+    "slug": "crystal-white-table-salt",
+    "categoryKey": "table-salt",
+    "group": "edible-mineral",
+    "groupLabel": "Edible & Mineral Salts",
+    "title": "Rock Salt Crystal White (Fine)",
+    "shortDescription": "Pure, crystal white fine-milled Himalayan salt.",
+    "fullDescription": "Cleanly milled crystal white Himalayan fine rock salt with crisp salinity and high mineral purity for gourmet kitchens, food processing, and bulk export.",
+    "image": "/images/rock-salt-crystal-white-fine.jpg",
+    "alt": "Fine crystal white Himalayan rock salt in export sack",
+    "gallery": [
+      "/images/rock-salt-crystal-white-fine.jpg",
+      "/images/pro-white-salt.jpg"
+    ],
+    "applications": [
+      "Tabletop seasoning",
+      "Bakery & food service",
+      "Brine preparation"
+    ],
+    "packagingOptions": [
+      "25 kg export bags",
+      "Retail shakers & pouches",
+      "Bulk foodservice tubs"
+    ],
+    "grades": [
+      "30 Mesh Refined",
+      "Extra Fine Table Grade",
+      "Coarse Crystal"
+    ]
+  },
+  {
+    "slug": "black-color-salt",
+    "categoryKey": "black-salt",
+    "group": "edible-mineral",
+    "groupLabel": "Edible & Mineral Salts",
+    "title": "Rock Salt Grey Color",
+    "shortDescription": "Distinctive grey mineral rock salt with rich trace elements.",
+    "fullDescription": "Natural Salt is a premier manufacturer and global exporter of Himalayan black and grey rock salt. Sourced directly from the Himalayan Salt Range, our black salt is sorted, cleaned, washed, and processed into over 100 grades and sizes—including raw lumps, granules, and 25-mesh fine powder ready for worldwide export.",
+    "image": "/images/rock-salt-grey-color.jpg",
+    "alt": "Natural grey color Himalayan rock salt crystals",
+    "gallery": [
+      "/images/rock-salt-grey-color.jpg",
+      "/images/black-salt-fine-25-mesh.jpg"
+    ],
+    "applications": [
+      "Spice & masala blends",
+      "Vegan culinary seasoning",
+      "Food processing"
+    ],
+    "packagingOptions": [
+      "25 kg moisture-barrier bags",
+      "Retail pouches",
+      "Bulk drums"
+    ],
+    "grades": [
+      "2–5 mm Granules",
+      "Fine Powder (50 mesh)",
+      "Raw Black Lumps"
+    ]
+  },
+  {
+    "slug": "black-salt-fine-25-mesh",
+    "categoryKey": "black-salt-fine",
+    "group": "edible-mineral",
+    "groupLabel": "Edible & Mineral Salts",
+    "title": "Black Salt Fine (25 Mesh)",
+    "shortDescription": "Precision-sieved 25-mesh Himalayan black salt.",
+    "fullDescription": "Finely ground 25-mesh Himalayan black salt (Kala Namak) prized for spice blends, chutneys, vegan culinary formulations, and foodservice seasoning.",
+    "image": "/images/black-salt-fine-25-mesh.jpg",
+    "alt": "Fine 25-mesh Himalayan black salt in a bowl",
+    "applications": [
+      "Spice & masala blends",
+      "Vegan culinary seasoning",
+      "Food processing"
+    ],
+    "packagingOptions": [
+      "25 kg moisture-barrier bags",
+      "500 g – 1 kg retail pouches",
+      "Bulk drums"
+    ],
+    "grades": [
+      "25 Mesh Fine",
+      "50 Mesh Extra Fine",
+      "Custom Sieved Grade"
+    ]
+  },
+  {
+    "slug": "natural-table-salt-grind",
+    "categoryKey": "natural-table-salt-grind",
+    "group": "edible-mineral",
+    "groupLabel": "Edible & Mineral Salts",
+    "title": "Natural Table Salt Grind",
+    "shortDescription": "Freshly ground natural Himalayan table salt.",
+    "fullDescription": "Natural Salt is a leading manufacturer and worldwide exporter of pure Himalayan table salt grind. Sourced directly from the Himalayan Salt Range, our salt is carefully sorted, cleaned, washed, and precision-milled into over 100 grades and mesh sizes—delivering consistent, free-flowing table salt ready for global retail and foodservice.",
+    "image": "/images/natural-table-salt-grind.jpg",
+    "alt": "Natural Himalayan table salt grind",
+    "gallery": [
+      "/images/natural-table-salt-grind.jpg",
+      "/images/white-crystal-granules.jpg"
+    ],
+    "applications": [
+      "Tabletop seasoning",
+      "Culinary cooking",
+      "Foodservice"
+    ],
+    "packagingOptions": [
+      "25 kg export bags",
+      "Retail shakers & pouches",
+      "Bulk foodservice tubs"
+    ],
+    "grades": [
+      "Fine Table Grind",
+      "Extra Fine",
+      "Medium Grind"
+    ]
+  },
+  {
+    "slug": "natural-salt-slab",
+    "categoryKey": "salt-slab",
+    "group": "edible-mineral",
+    "groupLabel": "Edible & Mineral Salts",
+    "title": "Salt Cooking Slabs",
+    "shortDescription": "Solid natural Himalayan salt cooking slabs for grilling & serving.",
+    "fullDescription": "Natural Salt is a premier manufacturer and global exporter of Himalayan salt cooking slabs. Sourced directly from the Himalayan Salt Range, our raw salt is sorted, cleaned, washed, and precision-cut into over 100 shapes and sizes at our modern facility—delivering food-safe cooking slabs, serving platters, and salt blocks ready for worldwide shipment.",
+    "image": "/images/natural-salt-slab.jpg",
+    "alt": "Himalayan pink salt cooking slab",
+    "gallery": [
+      "/images/natural-salt-slab.jpg",
+      "/images/salt-cooking-slabs.jpg"
+    ],
+    "applications": [
+      "BBQ & stovetop searing",
+      "Chilled sushi & dessert serving",
+      "Restaurant plating"
+    ],
+    "packagingOptions": [
+      "Shrink-wrapped individual blocks",
+      "Foam-lined export cartons",
+      "Palletized crates"
+    ],
+    "grades": [
+      "8×8×2 in Slab",
+      "12×8×2 in Chef Slab",
+      "Custom Sizes"
+    ]
+  },
+  {
+    "slug": "salt-cooking-slabs",
+    "categoryKey": "cooking-slabs",
+    "group": "edible-mineral",
+    "groupLabel": "Edible & Mineral Salts",
+    "title": "Natural Salt Slab",
+    "shortDescription": "Precision-cut natural Himalayan salt slabs for walls, spas & saunas.",
+    "fullDescription": "Natural Salt is a premier manufacturer and global exporter of natural Himalayan salt slabs. Sourced directly from the Himalayan Salt Range, our salt is sorted, cleaned, washed, and precision-cut into over 100 shapes and sizes at our modern facility—ideal for halotherapy salt rooms, backlit spa walls, dry saunas, and architectural interiors.",
+    "image": "/images/salt-cooking-slabs.jpg",
+    "alt": "Stacked natural pink Himalayan salt slabs",
+    "gallery": [
+      "/images/salt-cooking-slabs.jpg",
+      "/images/natural-salt-tile.jpg",
+      "/images/natural-salt-slab.jpg",
+      "/images/export-salt-bricks.jpg",
+      "/images/pro-salt-wall.jpg"
+    ],
+    "applications": [
+      "Halotherapy salt rooms",
+      "Sauna & spa walls",
+      "Architectural interiors"
+    ],
+    "packagingOptions": [
+      "Foam-lined export cartons",
+      "Shrink-wrapped bundles",
+      "Palletized crates"
+    ],
+    "grades": [
+      "8×4×1 in Slab",
+      "8×4×2 in Brick",
+      "Custom Cut Sizes"
+    ]
+  },
+  {
+    "slug": "salt-lamps-decor",
+    "categoryKey": "lamp-bowl",
+    "group": "lamps-decor",
+    "groupLabel": "Salt Lamps & Décor",
+    "title": "Salt Lamps, Bowls & Candle Holders",
+    "shortDescription": "Bring warm amber wellness and beauty to any space.",
+    "fullDescription": "Hand-carved natural salt lamps, fire-bowl chunk lamps, and multi-tea-light candle holders fitted on polished wood bases with certified electrical cords.",
+    "image": "/images/7028658725918ea50cec64b99b0ac7a3.jpg",
+    "alt": "Glowing hand-carved pink Himalayan salt lamp with candle",
+    "gallery": [
+      "/images/crafted-lamp-1.png",
+      "/images/crafted-lamp-2.jpg",
+      "/images/crafted-lamp-3.png",
+      "/images/crafted-lamp-4.jpg",
+      "/images/export-lamps-group.jpg"
+    ],
+    "applications": [
+      "Home & hospitality décor",
+      "Wellness studios",
+      "Retail giftware"
+    ],
+    "packagingOptions": [
+      "Individual color gift boxes",
+      "Master export cartons",
+      "Custom-fitted foam inserts"
+    ],
+    "grades": [
+      "2–3 kg / 3–5 kg / 5–7 kg",
+      "Salt Lamp Bowls",
+      "1–3 Hole Candle Holders"
+    ]
+  },
+  {
+    "slug": "christmas-tree-salt-lamp",
+    "categoryKey": "christmas-tree-lamp",
+    "group": "lamps-decor",
+    "groupLabel": "Salt Lamps & Décor",
+    "title": "Christmas Tree Salt Lamp",
+    "shortDescription": "Festive hand-carved Christmas tree Himalayan salt lamp.",
+    "fullDescription": "Natural Salt is a premier manufacturer and worldwide exporter of Christmas Tree Himalayan salt lamps. Sourced directly from the Himalayan Salt Range, our salt is sorted, cleaned, washed, and hand-carved into over 100 shapes and sizes at our modern facility—delivering festive tree-shaped lamps ready for global shipment.",
+    "image": "/images/christmas-tree-1.png",
+    "alt": "Christmas tree shaped Himalayan salt lamp",
+    "gallery": [
+      "/images/christmas-tree-1.png",
+      "/images/christmas-tree-2.jpg",
+      "/images/christmas-tree-3.png"
+    ],
+    "applications": [
+      "Seasonal giftware",
+      "Home & living décor",
+      "Retail boutiques"
+    ],
+    "packagingOptions": [
+      "Individual gift boxes",
+      "UL/CE/UK cord options",
+      "Master cartons"
+    ],
+    "grades": [
+      "2–3 kg",
+      "3–5 kg",
+      "Custom Gift Sizes"
+    ]
+  },
+  {
+    "slug": "mushroom-salt-lamps",
+    "categoryKey": "mushroom-lamp",
+    "group": "lamps-decor",
+    "groupLabel": "Salt Lamps & Décor",
+    "title": "Mushroom Salt Lamps",
+    "shortDescription": "Hand-lathed mushroom-shaped Himalayan salt lamp.",
+    "fullDescription": "Natural Salt is a premier manufacturer and global exporter of crafted Himalayan salt lamps. Sourced directly from the Himalayan Salt Range, our salt is sorted, cleaned, washed, and carved into over 100 shapes and sizes at our modern facility—including mushroom lamps, flame lamps, fire bowls, and custom-ordered designs ready for worldwide export.",
+    "image": "/images/mushroom-3.jpg",
+    "alt": "Mushroom shaped Himalayan salt lamp",
+    "gallery": [
+      "/images/mushroom-1.jpg",
+      "/images/mushroom-2.jpg",
+      "/images/mushroom-3.jpg",
+      "/images/mushroom-4.jpg"
+    ],
+    "applications": [
+      "Bedroom night light",
+      "Wellness studios",
+      "Giftware retail"
+    ],
+    "packagingOptions": [
+      "Individual gift boxes",
+      "Protective foam inserts",
+      "Master cartons"
+    ],
+    "grades": [
+      "2–3 kg",
+      "3–5 kg",
+      "Custom Finishes"
+    ]
+  },
+  {
+    "slug": "salt-lamp-bowl",
+    "categoryKey": "lamp-bowl",
+    "group": "lamps-decor",
+    "groupLabel": "Salt Lamps & Décor",
+    "title": "Salt Lamp Bowl",
+    "shortDescription": "Fire-bowl Himalayan salt lamp filled with glowing chunks.",
+    "fullDescription": "Natural Salt is a premier manufacturer and worldwide exporter of Himalayan salt lamp bowls. Sourced directly from the Himalayan Salt Range, our salt is sorted, cleaned, washed, and hand-carved into over 100 shapes and sizes at our modern facility—including fire-bowl lamps filled with glowing salt chunks, tea-light holders, and custom designs ready for global export.",
+    "image": "/images/salt-lamp-bowl.jpg",
+    "alt": "Fire-bowl Himalayan salt lamp",
+    "gallery": [
+      "/images/salt-lamp-bowl.jpg",
+      "/images/mushroom-4.jpg"
+    ],
+    "applications": [
+      "Home & hospitality décor",
+      "Spa ambiance",
+      "Giftware retail"
+    ],
+    "packagingOptions": [
+      "Individual gift boxes",
+      "Protective foam inserts",
+      "Master cartons"
+    ],
+    "grades": [
+      "Standard Fire Bowl",
+      "Large Fire Bowl",
+      "With Bean/Egg Chunks"
+    ]
+  },
+  {
+    "slug": "crafted-candle-holders",
+    "categoryKey": "candle-holders",
+    "group": "lamps-decor",
+    "groupLabel": "Salt Lamps & Décor",
+    "title": "Crafted Candle Holders",
+    "shortDescription": "Multi-hole and sculpted Himalayan salt candle holders.",
+    "fullDescription": "Natural Salt is a premier manufacturer and worldwide exporter of crafted Himalayan salt candle holders. Sourced directly from the Himalayan Salt Range, our salt is sorted, cleaned, washed, and hand-carved into over 100 shapes and sizes at our modern facility—including 1-hole, 2-hole, 3-hole, and multi-tea-light holders ready for global shipment.",
+    "image": "/images/candle-2.jpg",
+    "alt": "Crafted Himalayan salt candle holders",
+    "gallery": [
+      "/images/candle-1.jpg",
+      "/images/candle-2.jpg",
+      "/images/candle-3.jpg",
+      "/images/candle-4.jpg"
+    ],
+    "applications": [
+      "Dining & hospitality",
+      "Spa & yoga studios",
+      "Home décor"
+    ],
+    "packagingOptions": [
+      "Gift boxes",
+      "Master export cartons",
+      "Custom barcoding"
+    ],
+    "grades": [
+      "Single Hole",
+      "Double Hole",
+      "Triple Hole"
+    ]
+  },
+  {
+    "slug": "crafted-shape-salt-lamps",
+    "categoryKey": "mushroom-lamp",
+    "group": "lamps-decor",
+    "groupLabel": "Salt Lamps & Décor",
+    "title": "Crafted Shape & Animal Salt Lamps",
+    "shortDescription": "Sculpted mushroom, Christmas tree, globe & animal lamps.",
+    "fullDescription": "Natural Salt is a premier manufacturer and worldwide exporter of hand-carved animal salt lamps. Sourced directly from the Himalayan Salt Range, our salt is sorted, cleaned, washed, and sculpted into over 100 shapes and sizes at our modern facility—including Elephant, Cat, Dog, Horse, and custom animal salt lamps ready for global export.",
+    "image": "/images/animal-1.jpg",
+    "alt": "Hand-carved Himalayan animal salt lamp",
+    "gallery": [
+      "/images/animal-1.jpg",
+      "/images/animal-2.jpg",
+      "/images/animal-3.jpg",
+      "/images/animal-4.jpg"
+    ],
+    "applications": [
+      "Boutique giftware",
+      "Children's night lights",
+      "Interior accent lighting"
+    ],
+    "packagingOptions": [
+      "Protective inner boxes",
+      "UL/CE/UK cord options",
+      "Master cartons"
+    ],
+    "grades": [
+      "Mushroom & Christmas Tree",
+      "Diamond, Flower & Globe",
+      "Carved Animal Series"
+    ]
+  },
+  {
+    "slug": "salt-natural-t-light",
+    "categoryKey": "salt-t-light",
+    "group": "lamps-decor",
+    "groupLabel": "Salt Lamps & Décor",
+    "title": "Salt Natural T-Light",
+    "shortDescription": "Natural crystal tea-light candle holders.",
+    "fullDescription": "Hand-hollowed natural Himalayan salt tea-light holders that emit a warm amber glow when lit, ideal for hospitality, dining, and wellness spaces.",
+    "image": "/images/salt-natural-t-light.jpg",
+    "alt": "Natural Himalayan salt tea-light candle holder",
+    "applications": [
+      "Hospitality & dining",
+      "Spa ambiance",
+      "Home & gift retail"
+    ],
+    "packagingOptions": [
+      "Single or twin gift packs",
+      "Bulk export cartons",
+      "Custom barcoding"
+    ],
+    "grades": [
+      "Single T-Light",
+      "Twin & Triple Holders",
+      "Heart & Cylinder Shapes"
+    ]
+  },
+  {
+    "slug": "natural-bath-salt-chunks",
+    "categoryKey": "bath-salt",
+    "group": "wellness-spa",
+    "groupLabel": "Wellness, Spa & Livestock",
+    "title": "Natural Bath Salt Chunks",
+    "shortDescription": "Unrefined Himalayan bath salt chunks for mineral soaks.",
+    "fullDescription": "Natural Salt is a premier manufacturer and worldwide exporter of natural Himalayan bath salt chunks. Sourced directly from the Himalayan Salt Range, our salt is sorted, cleaned, washed, and graded into over 100 sizes at our modern facility—delivering pure mineral bath chunks, sole crystals, and spa salts ready for global shipment.",
+    "image": "/images/natural-bath-salt-chunks.jpg",
+    "alt": "Natural Himalayan bath salt chunks",
+    "gallery": [
+      "/images/natural-bath-salt-chunks.jpg",
+      "/images/bath-and-spa-salt.jpg"
+    ],
+    "applications": [
+      "Mineral bath soaks",
+      "Sole therapy",
+      "Spa & resort treatments"
+    ],
+    "packagingOptions": [
+      "1 kg – 5 kg spa tubs",
+      "25 kg bulk sacks",
+      "Retail pouches"
+    ],
+    "grades": [
+      "1–3 cm Chunks",
+      "3–5 cm Large Chunks",
+      "Fine Bath Grade"
+    ]
+  },
+  {
+    "slug": "salt-massage",
+    "categoryKey": "salt-massage",
+    "group": "wellness-spa",
+    "groupLabel": "Wellness, Spa & Livestock",
+    "title": "Salt Massage",
+    "shortDescription": "Smooth-polished Himalayan salt massage stones & bars.",
+    "fullDescription": "Natural Salt is a premier manufacturer and worldwide exporter of Himalayan salt massage stones. Sourced directly from the Himalayan Salt Range, our salt is sorted, cleaned, washed, and hand-polished into over 100 shapes and sizes at our modern facility—including oval massage stones, spheres, heart shapes, and spa bars ready for global shipment.",
+    "image": "/images/salt-massage-card.png",
+    "alt": "Himalayan salt massage stones and spa products",
+    "gallery": [
+      "/images/salt-massage-card.png",
+      "/images/salt-massage-1.png",
+      "/images/salt-massage-2.png",
+      "/images/pro-salt-massage.jpg"
+    ],
+    "applications": [
+      "Warm salt stone massage",
+      "Spa & wellness clinics",
+      "Personal care"
+    ],
+    "packagingOptions": [
+      "Velvet pouches & gift boxes",
+      "Bulk spa cartons",
+      "OEM sets"
+    ],
+    "grades": [
+      "Oval Massage Stone",
+      "Heart & Bar Shapes",
+      "Assorted Spa Sets"
+    ]
+  },
+  {
+    "slug": "salt-ball",
+    "categoryKey": "salt-ball",
+    "group": "wellness-spa",
+    "groupLabel": "Wellness, Spa & Livestock",
+    "title": "Salt Ball",
+    "shortDescription": "Smoothly turned Himalayan salt spheres for massage & spa.",
+    "fullDescription": "Hand-lathed spherical Himalayan salt massage balls used warm or chilled in spa therapies, muscle relaxation treatments, and detox rituals.",
+    "image": "/images/salt-ball.jpg",
+    "alt": "Smoothly turned Himalayan pink salt massage spheres",
+    "applications": [
+      "Hot & cold stone massage",
+      "Spa & wellness clinics",
+      "Personal care kits"
+    ],
+    "packagingOptions": [
+      "Velvet pouches & gift boxes",
+      "Bulk spa cartons",
+      "OEM sets"
+    ],
+    "grades": [
+      "50 mm Sphere",
+      "60–70 mm Massage Ball",
+      "Assorted Sets"
+    ]
+  },
+  {
+    "slug": "animal-lick-salt",
+    "categoryKey": "animal-licks",
+    "group": "livestock-oem",
+    "groupLabel": "Wellness, Spa & Livestock",
+    "title": "Animal Salt Licks Products",
+    "shortDescription": "Essential trace-mineral nutrition for livestock.",
+    "fullDescription": "Natural Salt is a premier manufacturer and worldwide exporter of Himalayan animal salt licks. Sourced directly from the Himalayan Salt Range, our salt is sorted, cleaned, and shaped into over 100 sizes at our modern facility—including rope-hung cylinders, weather-resistant lick blocks, and mineral supplements for horses, cattle, sheep, and livestock ready for global export.",
+    "image": "/images/animal-lick-salt-horse.jpg",
+    "alt": "Horse licking a rope-hung pink Himalayan mineral salt lick block",
+    "gallery": [
+      "/images/animal-lick-salt-horse.jpg",
+      "/images/animal-lick-1.jpg",
+      "/images/animal-lick-2.jpg",
+      "/images/animal-lick-3.jpg",
+      "/images/animal-lick-4.jpg",
+      "/images/export-animal-lick-1.jpg",
+      "/images/export-animal-lick-2.jpg",
+      "/images/pro-animal-licks.jpg"
+    ],
+    "applications": [
+      "Dairy & beef cattle",
+      "Equine nutrition",
+      "Pasture & stable mineral supply"
+    ],
+    "packagingOptions": [
+      "2–3 kg rope-hung blocks",
+      "5 kg & 10 kg blocks",
+      "Palletized export crates"
+    ],
+    "grades": [
+      "Natural Raw Lumps",
+      "Drilled Cylinder Licks",
+      "Compressed Mineral Blocks"
+    ]
+  }
+]
