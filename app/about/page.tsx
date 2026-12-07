@@ -320,8 +320,8 @@ export default function AboutPage() {
             <div className="lg:col-span-6">
               <div className="relative aspect-[16/10] w-full overflow-hidden border border-neutral-200">
                 <Image
-                  src="/images/3342498911ebf5fa88a5c6999fefebaa.jpg"
-                  alt="Raw unrefined pink Himalayan rock salt crystals"
+                  src="/images/himalayan-rock-salt-dark-pink-raw.jpg"
+                  alt="Raw dark pink Himalayan rock salt crystals"
                   fill
                   sizes="(max-width: 1024px) 100vw, 50vw"
                   className="object-cover"
