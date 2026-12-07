@@ -1,9 +1,8 @@
 import type { Metadata } from "next";
 import { Plus_Jakarta_Sans, Playfair_Display } from "next/font/google";
 import "./globals.css";
-import { Header } from "@/components/layout/Header";
-import { Footer } from "@/components/layout/Footer";
-import { WhatsAppButton } from "@/components/layout/WhatsAppButton";
+import { getSiteConfig } from "@/lib/cms/store";
+import { SiteChrome } from "@/components/layout/SiteChrome";
 
 const plusJakarta = Plus_Jakarta_Sans({
   subsets: ["latin"],
@@ -17,35 +16,35 @@ const playfair = Playfair_Display({
   display: "swap",
 });
 
-export const metadata: Metadata = {
-  title: {
-    default: "Natural Salt | Pure Himalayan Salt for the World",
-    template: "%s | Natural Salt",
-  },
-  description:
-    "Natural Salt is an international Himalayan salt manufacturer and exporter sourcing pure rock salt, crystal white table salt, salt lamps, bath salts, and private-label solutions from Khewra Mines.",
-  openGraph: {
-    title: "Natural Salt | Pure Himalayan Salt for the World",
-    description:
-      "International Himalayan salt manufacturer and exporter from Khewra Mines — rock salt, table salt, salt lamps, bath & spa salt, private label, and animal lick salt.",
-    type: "website",
-    locale: "en_US",
-    siteName: "Natural Salt",
-  },
-};
+export async function generateMetadata(): Promise<Metadata> {
+  const site = await getSiteConfig();
+  return {
+    title: {
+      default: site.seo.defaultTitle,
+      template: site.seo.titleTemplate,
+    },
+    description: site.seo.defaultDescription,
+    openGraph: {
+      title: site.seo.defaultTitle,
+      description: site.seo.defaultDescription,
+      type: "website",
+      locale: "en_US",
+      siteName: site.seo.siteName,
+    },
+  };
+}
 
-export default function RootLayout({
+export default async function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const site = await getSiteConfig();
+
   return (
     <html lang="en" className={`${plusJakarta.variable} ${playfair.variable}`}>
-      <body className="flex min-h-screen flex-col bg-white font-sans text-[#777777] antialiased">
-        <Header />
-        <main className="flex-1">{children}</main>
-        <Footer />
-        <WhatsAppButton />
+      <body className="bg-white font-sans text-[#777777] antialiased">
+        <SiteChrome site={site}>{children}</SiteChrome>
       </body>
     </html>
   );

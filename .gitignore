@@ -23,6 +23,9 @@ yarn-error.log*
 # Env files
 .env*
 
+# CMS runtime JSON data (auto-seeded on startup; persist via volume on Coolify)
+/data/
+
 # TypeScript
 *.tsbuildinfo
 next-env.d.ts

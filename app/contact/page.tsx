@@ -3,6 +3,9 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, ChevronRight, MapPin, PackageCheck, ShieldCheck } from "lucide-react";
 import { InquiryForm } from "@/components/contact/InquiryForm";
+import { getPagesConfig, getProducts, getSiteConfig } from "@/lib/cms/store";
+
+export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
   title: "Contact Us",
@@ -14,34 +17,22 @@ interface ContactPageProps {
   searchParams: Promise<{ product?: string }>;
 }
 
-const EXPORT_PROCESS = [
-  {
-    step: "01",
-    title: "Specification Review",
-    detail: "Share your required salt grade, mesh size, lamp shape, or private-label format.",
-  },
-  {
-    step: "02",
-    title: "Packing & QC Confirmation",
-    detail: "Our in-house packing and QC team confirms bag/carton specs and compliance docs.",
-  },
-  {
-    step: "03",
-    title: "FOB / CIF Quotation",
-    detail: "Receive tailored pricing, container loadability, and export dispatch timelines.",
-  },
-];
-
 export default async function ContactPage({ searchParams }: ContactPageProps) {
-  const { product } = await searchParams;
+  const [{ product }, pages, site, products] = await Promise.all([
+    searchParams,
+    getPagesConfig(),
+    getSiteConfig(),
+    getProducts(),
+  ]);
+  const c = pages.contactPage;
+  const f = site.footer;
 
   return (
     <div className="bg-white">
-      {/* Modern Contact Hero Banner */}
       <section className="relative overflow-hidden bg-[#141414] py-16 text-white sm:py-20">
         <div className="pointer-events-none absolute inset-0" aria-hidden="true">
           <Image
-            src="/images/crousel-1.jfif"
+            src={c.heroImage}
             alt=""
             fill
             priority
@@ -67,25 +58,22 @@ export default async function ContactPage({ searchParams }: ContactPageProps) {
           <div className="max-w-3xl">
             <p className="inline-flex items-center gap-2.5 text-xs font-bold tracking-[0.18em] text-[#EF5B3F] uppercase">
               <span className="h-0.5 w-6 bg-[#EF5B3F]" aria-hidden="true" />
-              <span>Global Export &amp; B2B Desk</span>
+              <span>{c.heroEyebrow}</span>
             </p>
             <h1 className="mt-3 font-serif text-3xl leading-[1.1] font-bold tracking-tight text-white sm:text-5xl">
-              Partner With Natural Salt
+              {c.heroTitle}
             </h1>
             <p className="mt-4 max-w-2xl text-base leading-relaxed text-neutral-200 sm:text-lg">
-              Request FOB or CIF export quotations, private-label packaging
-              specs, or sample dispatches directly from our Khewra sourcing
-              and packing facility.
+              {c.heroSubtitle}
             </p>
           </div>
         </div>
       </section>
 
-      {/* Main Export Inquiry Workspace */}
       <section className="bg-[#EDEDED] py-14 sm:py-20">
         <div className="mx-auto grid max-w-7xl grid-cols-1 gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
           <div id="inquiry" className="scroll-mt-24 lg:col-span-7">
-            <InquiryForm initialProduct={product ?? ""} />
+            <InquiryForm initialProduct={product ?? ""} products={products} />
           </div>
 
           <aside className="space-y-6 lg:col-span-5">
@@ -99,25 +87,25 @@ export default async function ContactPage({ searchParams }: ContactPageProps) {
                     Head Office &amp; Mine Sourcing
                   </h2>
                   <p className="mt-1.5 text-sm font-semibold text-[#2B2B2B]">
-                    Mian Kabir International
+                    {f.headOffice.companyName}
                   </p>
                   <p className="mt-0.5 text-sm leading-relaxed text-[#777777]">
-                    Karimia Building Khewra (Distt. Jhelum), Pakistan.
+                    {f.headOffice.address}
                   </p>
                   <div className="mt-3 space-y-1 text-xs text-[#777777]">
                     <p>
                       <span className="font-semibold text-[#2B2B2B]">Mob:</span>{" "}
-                      +92-300-7674041 / +92 333 222 8221
+                      {f.contact.mob1} / {f.contact.mob2}
                     </p>
                     <p>
                       <span className="font-semibold text-[#2B2B2B]">Phone:</span>{" "}
-                      +92-544-231147 &bull;{" "}
+                      {f.headOffice.phone} &bull;{" "}
                       <span className="font-semibold text-[#2B2B2B]">Fax:</span>{" "}
-                      +92-544-231616
+                      {f.headOffice.fax}
                     </p>
                     <p>
                       <span className="font-semibold text-[#2B2B2B]">Email:</span>{" "}
-                      info@saltnatural.com
+                      {f.contact.infoEmail}
                     </p>
                   </div>
                 </div>
@@ -131,11 +119,10 @@ export default async function ContactPage({ searchParams }: ContactPageProps) {
                 </div>
                 <div>
                   <h2 className="font-serif text-xl font-bold text-[#2B2B2B]">
-                    In-House Packing &amp; QC
+                    {c.packingTitle}
                   </h2>
                   <p className="mt-1.5 text-sm leading-relaxed text-[#777777]">
-                    Dedicated packing unit for 25 kg export sacks, 1 MT totes,
-                    custom retail pouches, and foam-protected salt lamp cartons.
+                    {c.packingDescription}
                   </p>
                 </div>
               </div>
@@ -145,12 +132,12 @@ export default async function ContactPage({ searchParams }: ContactPageProps) {
               <div className="mb-5 flex items-center gap-3">
                 <ShieldCheck className="h-5 w-5 text-[#EF5B3F]" aria-hidden="true" />
                 <h2 className="font-serif text-xl font-bold text-white">
-                  How Export Inquiries Work
+                  {c.processTitle}
                 </h2>
               </div>
 
               <div className="space-y-4">
-                {EXPORT_PROCESS.map((item) => (
+                {c.processSteps.map((item) => (
                   <div
                     key={item.step}
                     className="flex items-start gap-3.5 border-t border-white/15 pt-4 first:border-t-0 first:pt-0"
@@ -172,27 +159,24 @@ export default async function ContactPage({ searchParams }: ContactPageProps) {
         </div>
       </section>
 
-      {/* Embedded Location Map */}
       <section className="border-t border-neutral-200 bg-white py-12 sm:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mb-6 flex flex-col justify-between gap-2 sm:flex-row sm:items-end">
             <div>
               <p className="text-xs font-bold tracking-[0.16em] text-[#B5653A] uppercase">
-                Location
+                {c.mapEyebrow}
               </p>
               <h2 className="mt-1 font-serif text-2xl font-bold text-[#2B2B2B] sm:text-3xl">
-                Khewra Salt Range, Pakistan
+                {c.mapTitle}
               </h2>
             </div>
-            <p className="text-sm text-[#777777]">
-              Khewra / Pind Dadan Khan, District Jhelum, Punjab
-            </p>
+            <p className="text-sm text-[#777777]">{c.mapSubtitle}</p>
           </div>
 
           <div className="overflow-hidden border border-neutral-200 bg-[#EDEDED]">
             <iframe
-              title="Map of Khewra Salt Mines, Pind Dadan Khan, Punjab, Pakistan"
-              src="https://www.openstreetmap.org/export/embed.html?bbox=72.9700%2C32.6150%2C73.0400%2C32.6650&layer=mapnik&marker=32.6410%2C73.0080"
+              title={c.mapTitle}
+              src={c.mapEmbedUrl}
               className="h-[280px] w-full border-0 sm:h-[420px]"
               loading="lazy"
             />
@@ -200,28 +184,25 @@ export default async function ContactPage({ searchParams }: ContactPageProps) {
         </div>
       </section>
 
-      {/* Bottom Helpful Resources Strip */}
       <section className="border-t border-neutral-200 bg-[#EDEDED] py-12">
         <div className="mx-auto flex max-w-7xl flex-col items-start justify-between gap-6 px-4 sm:flex-row sm:items-center sm:px-6 lg:px-8">
           <div>
             <h2 className="font-serif text-2xl font-bold text-[#2B2B2B]">
-              Review Specifications Before Ordering
+              {c.resourcesTitle}
             </h2>
-            <p className="mt-1 text-sm text-[#777777]">
-              Explore our complete catalog of grades, packaging formats, and mine heritage.
-            </p>
+            <p className="mt-1 text-sm text-[#777777]">{c.resourcesSubtitle}</p>
           </div>
           <div className="flex flex-wrap gap-3">
             <Link
               href="/products"
-              className="inline-flex items-center gap-2 border border-neutral-300 px-5 py-2.5 text-sm font-semibold text-[#2B2B2B] transition-colors hover:border-[#EF5B3F] hover:text-[#EF5B3F]"
+              className="inline-flex items-center gap-2 border border-neutral-300 bg-white px-5 py-2.5 text-sm font-semibold text-[#2B2B2B] transition-colors hover:border-[#EF5B3F] hover:text-[#EF5B3F]"
             >
               <span>Product Catalog</span>
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </Link>
             <Link
               href="/salt-mines"
-              className="inline-flex items-center gap-2 border border-neutral-300 px-5 py-2.5 text-sm font-semibold text-[#2B2B2B] transition-colors hover:border-[#EF5B3F] hover:text-[#EF5B3F]"
+              className="inline-flex items-center gap-2 border border-neutral-300 bg-white px-5 py-2.5 text-sm font-semibold text-[#2B2B2B] transition-colors hover:border-[#EF5B3F] hover:text-[#EF5B3F]"
             >
               <span>Khewra Salt Mines</span>
               <ArrowRight className="h-4 w-4" aria-hidden="true" />

@@ -4,7 +4,9 @@ import Link from "next/link";
 import { ArrowRight, ChevronRight } from "lucide-react";
 import { Button } from "@/components/ui/Button";
 import { ContactCta } from "@/components/home/ContactCta";
-import { PRODUCTS } from "@/lib/data";
+import { getPagesConfig, getProducts, getSiteConfig } from "@/lib/cms/store";
+
+export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
   title: "About Us",
@@ -12,94 +14,20 @@ export const metadata: Metadata = {
     "Natural Salt Company is a manufacturer and worldwide exporter of Himalayan salt, crafted salt lamps, granulated salt, bath salt, and industrial rock salt from Pakistan.",
 };
 
-const KEY_FIGURES = [
-  {
-    value: "1,400+",
-    unit: "Tons / Day",
-    label: "700 km Coastal Sea Salt Belt",
-  },
-  {
-    value: "200",
-    unit: "Tons / Day",
-    label: "Tharparkar & Rahim Yar Khan Lakes",
-  },
-  {
-    value: "100%",
-    unit: "In-House",
-    label: "Dedicated Packing & QC Unit",
-  },
-];
+export default async function AboutPage() {
+  const [pages, site, products] = await Promise.all([
+    getPagesConfig(),
+    getSiteConfig(),
+    getProducts(),
+  ]);
+  const a = pages.about;
 
-const LAMP_VARIETIES = [
-  {
-    name: "Natural & Crafted Lamps",
-    detail: "Diamond, Flower, Mushroom, Tear-Drop, Football & Globe shapes",
-  },
-  {
-    name: "Crystal & Colour Grades",
-    detail: "Pink, Grey & Black Crystal Lamps in Bean and Egg sizes",
-  },
-  {
-    name: "Salt Lumps & Crystals",
-    detail: "Raw natural boulders and hand-shaped mineral lumps",
-  },
-  {
-    name: "Artisan Salt Animals",
-    detail: "Hand-carved Dog, Elephant, Lion & custom handicrafts",
-  },
-  {
-    name: "Granulated & Bath Salt",
-    detail: "Sieved culinary, spa, and industrial mineral grades",
-  },
-  {
-    name: "Export Packaging & QC",
-    detail: "In-house packing unit with categorized quality inspection",
-  },
-];
-
-const ROCK_SALT_APPLICATIONS = [
-  {
-    index: "01",
-    title: "Culinary & Nutrition",
-    description:
-      "Essential for human and animal nutrition—delivering clean taste and natural trace minerals without chemical anti-caking additives.",
-  },
-  {
-    index: "02",
-    title: "Water Softening Plants",
-    description:
-      "Removes calcium and magnesium hardness compounds in residential, commercial, and industrial water-softening systems.",
-  },
-  {
-    index: "03",
-    title: "Chemical & Oil/Gas Industry",
-    description:
-      "Core raw material for sodium bicarbonate, caustic soda, hydrochloric acid, chlorine, soap, glazes, and metallurgical flux.",
-  },
-  {
-    index: "04",
-    title: "Winter Road De-Icing",
-    description:
-      "Lowers the melting point of ice during winter months to keep northern highways, streets, and thoroughfares clear.",
-  },
-];
-
-const ADDITIVES_AVOIDED = [
-  "Silicon Aluminates",
-  "Potassium Iodide",
-  "Tricalcium Phosphate",
-  "Magnesium Carbonate",
-  "Sodium Bicarbonate",
-];
-
-export default function AboutPage() {
   return (
     <div className="bg-white">
-      {/* 1. Cinematic Full-Width Editorial Hero */}
       <section className="relative overflow-hidden bg-[#141414] text-white">
         <div className="pointer-events-none absolute inset-0" aria-hidden="true">
           <Image
-            src="/images/khewra-salt-mine.jpg"
+            src={a.heroImage}
             alt="Illuminated salt tunnel inside Khewra Salt Mines"
             fill
             priority
@@ -125,18 +53,16 @@ export default function AboutPage() {
           <div className="max-w-3xl">
             <p className="inline-flex items-center gap-2.5 text-xs font-bold tracking-[0.18em] text-[#EF5B3F] uppercase">
               <span className="h-0.5 w-6 bg-[#EF5B3F]" aria-hidden="true" />
-              <span>Natural Salt Company</span>
+              <span>{a.heroEyebrow}</span>
             </p>
 
             <h1 className="mt-3 font-serif text-3xl leading-[1.1] font-bold tracking-tight text-white sm:text-5xl lg:text-6xl">
-              Crafted in Khewra.
-              <span className="block text-[#EF5B3F]">Exported Worldwide.</span>
+              {a.heroTitle}
+              <span className="block text-[#EF5B3F]">{a.heroTitleHighlight}</span>
             </h1>
 
             <p className="mt-5 max-w-2xl text-base leading-relaxed text-neutral-200 sm:text-lg">
-              Leading manufacturer and worldwide exporter of Himalayan salt
-              products—combining mine-direct sourcing, an in-house packing unit,
-              and dedicated quality control.
+              {a.heroSubtitle}
             </p>
 
             <div className="mt-8 flex flex-wrap gap-4">
@@ -154,10 +80,9 @@ export default function AboutPage() {
           </div>
         </div>
 
-        {/* Bottom Architectural Key Figures Bar */}
         <div className="relative z-10 border-t border-white/15 bg-black/45 backdrop-blur-xs">
           <div className="mx-auto grid max-w-7xl grid-cols-1 divide-y divide-white/15 sm:grid-cols-3 sm:divide-x sm:divide-y-0">
-            {KEY_FIGURES.map((item) => (
+            {a.keyFigures.map((item) => (
               <div key={item.label} className="px-4 py-5 sm:px-6 lg:px-8">
                 <p className="font-serif text-2xl font-bold text-white sm:text-3xl">
                   {item.value}
@@ -174,27 +99,21 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* 2. Sticky Editorial Story + Product Capabilities Matrix */}
       <section className="bg-white py-16 sm:py-24">
         <div className="mx-auto grid max-w-7xl grid-cols-1 gap-12 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
           <div className="lg:col-span-5">
             <div className="lg:sticky lg:top-24">
               <p className="text-xs font-bold tracking-[0.16em] text-[#B5653A] uppercase">
-                Who We Are
+                {a.whoWeAreEyebrow}
               </p>
               <h2 className="mt-2 font-serif text-3xl font-bold tracking-tight text-[#2B2B2B] sm:text-4xl">
-                Built for Scale, Inspected for Purity
+                {a.whoWeAreTitle}
               </h2>
-              <p className="mt-4 text-base leading-relaxed text-[#777777]">
-                From raw Himalayan rock salt lumps and granulated food grades to
-                hundreds of sculpted salt lamp designs, we manage sourcing,
-                carving, packing, and export grading under one roof.
-              </p>
-              <p className="mt-4 text-base leading-relaxed text-[#777777]">
-                Our dedicated packing facility and internal QC department
-                ensure every lamp, crystal, and bulk container meets strict
-                international buyer specifications.
-              </p>
+              {a.whoWeAreParagraphs.map((para, idx) => (
+                <p key={idx} className="mt-4 text-base leading-relaxed text-[#777777]">
+                  {para}
+                </p>
+              ))}
               <div className="mt-8">
                 <Button href="/products" variant="primary" size="md">
                   Check Out Our Products
@@ -206,14 +125,14 @@ export default function AboutPage() {
           <div className="space-y-8 lg:col-span-7">
             <div className="relative aspect-[16/10] w-full overflow-hidden border border-neutral-200">
               <Image
-                src="/images/7028658725918ea50cec64b99b0ac7a3.jpg"
-                alt="Hand-crafted Himalayan salt lamp and crystal display"
+                src={a.whoWeAreImage}
+                alt={a.whoWeAreImageCaption}
                 fill
                 sizes="(max-width: 1024px) 100vw, 58vw"
                 className="object-cover"
               />
               <div className="absolute bottom-0 left-0 bg-[#141414]/90 px-4 py-2 text-xs font-semibold tracking-wider text-white uppercase">
-                In-House Packing &amp; QC Facility
+                {a.whoWeAreImageCaption}
               </div>
             </div>
 
@@ -223,11 +142,11 @@ export default function AboutPage() {
                   Manufacturing &amp; Product Capabilities
                 </h3>
                 <span className="text-xs font-semibold text-[#EF5B3F]">
-                  6 Core Lines
+                  {a.lampVarieties.length} Core Lines
                 </span>
               </div>
               <dl className="divide-y divide-neutral-200">
-                {LAMP_VARIETIES.map((item) => (
+                {a.lampVarieties.map((item) => (
                   <div
                     key={item.name}
                     className="grid grid-cols-1 gap-1 border-l-2 border-l-transparent px-6 py-4 transition-colors hover:border-l-[#EF5B3F] hover:bg-white sm:grid-cols-12 sm:gap-4"
@@ -246,58 +165,40 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* 3. Deep Brown Editorial Heritage Band */}
       <section className="bg-[#141414] py-16 text-white sm:py-20">
         <div className="mx-auto grid max-w-7xl grid-cols-1 gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:items-center lg:px-8">
           <div className="border-l-4 border-[#EF5B3F] pl-6 lg:col-span-5">
             <p className="text-xs font-bold tracking-[0.16em] text-[#EF5B3F] uppercase">
-              Geological &amp; Historical Legacy
+              {a.heritageEyebrow}
             </p>
             <h2 className="mt-2 font-serif text-3xl font-bold text-white sm:text-4xl">
-              &ldquo;Salarium&rdquo; — Worth Its Weight in History
+              {a.heritageTitle}
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-neutral-300">
-              Ancient cultures traded salt cakes as currency, and the word
-              &ldquo;salary&rdquo; originates from the Latin{" "}
-              <em className="text-white">salarium</em>—the salt wages paid to
-              Roman soldiers.
+              {a.heritageQuoteNote}
             </p>
           </div>
 
           <div className="space-y-4 text-base leading-relaxed text-neutral-200 lg:col-span-7">
-            <p>
-              Like natural spring water, the biophysical quality of natural
-              crystalline salt depends directly on its geological origin. Salt
-              is vital for both humans and animals, and Pakistan&apos;s mineral
-              landscape spans ancient Himalayan rock salt seams alongside a
-              700 km coastal sea-salt belt (producing over 1,400 tons per day)
-              and lake deposits in Tharparkar and Rahim Yar Khan (200 tons per
-              day).
-            </p>
-            <p>
-              Common salt—sodium chloride (NaCl)—is obtained either by
-              evaporating sea water or by mining ancient mineral rock salt
-              deposits formed over millions of years.
-            </p>
+            {a.heritageParagraphs.map((para, idx) => (
+              <p key={idx}>{para}</p>
+            ))}
           </div>
         </div>
       </section>
 
-      {/* 4. Why Rock Salt? + 01-04 Application Grid */}
       <section className="bg-white py-16 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-12">
             <div className="lg:col-span-6">
               <p className="text-xs font-bold tracking-[0.16em] text-[#B5653A] uppercase">
-                Unrefined Advantage
+                {a.whyRockSaltEyebrow}
               </p>
               <h2 className="mt-2 font-serif text-3xl font-bold tracking-tight text-[#2B2B2B] sm:text-4xl">
-                Why Rock Salt Over Processed Sea Salt?
+                {a.whyRockSaltTitle}
               </h2>
               <p className="mt-4 text-base leading-relaxed text-[#777777]">
-                Natural Himalayan rock salt is free from heat processing and
-                synthetic chemical additives—preserving its pure crystalline
-                structure from mine to table.
+                {a.whyRockSaltDescription}
               </p>
 
               <div className="mt-6 border border-neutral-200 bg-[#EDEDED]/60 p-5">
@@ -305,7 +206,7 @@ export default function AboutPage() {
                   Free From Synthetic Additives Such As:
                 </p>
                 <div className="mt-3 flex flex-wrap gap-2">
-                  {ADDITIVES_AVOIDED.map((additive) => (
+                  {a.additivesAvoided.map((additive) => (
                     <span
                       key={additive}
                       className="border border-neutral-300 bg-white px-3 py-1 text-xs font-medium text-[#2B2B2B]"
@@ -320,8 +221,8 @@ export default function AboutPage() {
             <div className="lg:col-span-6">
               <div className="relative aspect-[16/10] w-full overflow-hidden border border-neutral-200">
                 <Image
-                  src="/images/himalayan-rock-salt-dark-pink-raw.jpg"
-                  alt="Raw dark pink Himalayan rock salt crystals"
+                  src={a.whyRockSaltImage}
+                  alt={a.whyRockSaltTitle}
                   fill
                   sizes="(max-width: 1024px) 100vw, 50vw"
                   className="object-cover"
@@ -331,7 +232,7 @@ export default function AboutPage() {
           </div>
 
           <div className="mt-14 grid grid-cols-1 gap-px border border-neutral-200 bg-neutral-200 sm:grid-cols-2 lg:grid-cols-4">
-            {ROCK_SALT_APPLICATIONS.map((app) => (
+            {a.applications.map((app) => (
               <div
                 key={app.index}
                 className="flex flex-col justify-between bg-white p-7 transition-colors hover:bg-[#EDEDED]/40"
@@ -354,16 +255,15 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* 5. What We're Working On — Asymmetric Bento Gallery */}
       <section className="border-t border-neutral-200 bg-[#EDEDED] py-16 sm:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mb-10 flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
             <div>
               <p className="text-xs font-bold tracking-[0.16em] text-[#B5653A] uppercase">
-                Product Craftsmanship
+                {a.showcaseEyebrow}
               </p>
               <h2 className="mt-2 font-serif text-3xl font-bold text-[#2B2B2B] sm:text-4xl">
-                What We&apos;re Working On
+                {a.showcaseTitle}
               </h2>
             </div>
             <Link
@@ -376,7 +276,7 @@ export default function AboutPage() {
           </div>
 
           <div className="grid grid-cols-1 gap-5 md:grid-cols-12">
-            {PRODUCTS.map((item, idx) => {
+            {products.slice(0, 6).map((item, idx) => {
               const spanClass =
                 idx === 0
                   ? "md:col-span-7"
@@ -421,8 +321,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* 6. Full-Width CTA */}
-      <ContactCta />
+      <ContactCta contactCta={site.homepage.contactCta} />
     </div>
   );
 }

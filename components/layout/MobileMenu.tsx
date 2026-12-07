@@ -4,15 +4,16 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { ChevronDown, X, ArrowRight } from "lucide-react";
-import { NAV_ITEMS } from "@/lib/data";
+import type { SiteConfig } from "@/lib/cms/types";
 
 interface MobileMenuProps {
   isOpen: boolean;
   onClose: () => void;
   pathname: string;
+  header: SiteConfig["header"];
 }
 
-export function MobileMenu({ isOpen, onClose, pathname }: MobileMenuProps) {
+export function MobileMenu({ isOpen, onClose, pathname, header }: MobileMenuProps) {
   const [expandedLabel, setExpandedLabel] = useState<string | null>(null);
 
   useEffect(() => {
@@ -52,8 +53,8 @@ export function MobileMenu({ isOpen, onClose, pathname }: MobileMenuProps) {
       <nav className="fixed inset-y-0 right-0 flex h-dvh w-full max-w-[85vw] flex-col bg-white shadow-xl sm:max-w-xs">
         <div className="flex items-center justify-between border-b border-neutral-200 px-5 py-3.5">
           <Image
-            src="/images/natural-salt-logo.png"
-            alt="Natural Salt"
+            src={header.logo}
+            alt={header.logoAlt}
             width={105}
             height={61}
             className="h-10 w-auto object-contain"
@@ -69,7 +70,7 @@ export function MobileMenu({ isOpen, onClose, pathname }: MobileMenuProps) {
         </div>
 
         <ul className="flex-1 divide-y divide-neutral-100 overflow-y-auto px-4 py-3">
-          {NAV_ITEMS.map((item) => {
+          {header.navItems.map((item) => {
             const isExpanded = expandedLabel === item.label;
             const isActive =
               item.href === "/"
@@ -78,11 +79,9 @@ export function MobileMenu({ isOpen, onClose, pathname }: MobileMenuProps) {
                   ? false
                   : pathname.startsWith(item.href);
 
-            const hasSubmenu = Boolean(item.megaMenu || item.children);
-
             return (
               <li key={item.label} className="py-1.5">
-                {hasSubmenu ? (
+                {item.hasMegaMenu ? (
                   <div>
                     <div className="flex items-center justify-between">
                       <Link
@@ -112,9 +111,9 @@ export function MobileMenu({ isOpen, onClose, pathname }: MobileMenuProps) {
                       </button>
                     </div>
 
-                    {isExpanded && item.megaMenu && (
+                    {isExpanded && (
                       <div className="mt-1 space-y-3 border-l-2 border-[#FFF0E9] pl-4">
-                        {item.megaMenu.map((col) => (
+                        {header.megaMenuColumns.map((col) => (
                           <div key={col.heading}>
                             <p className="px-2 py-1 text-[11px] font-bold tracking-wider text-[#B5653A] uppercase">
                               {col.heading}
@@ -155,11 +154,11 @@ export function MobileMenu({ isOpen, onClose, pathname }: MobileMenuProps) {
 
         <div className="border-t border-neutral-200 p-4">
           <Link
-            href="/contact#inquiry"
+            href={header.ctaHref}
             onClick={onClose}
             className="flex w-full items-center justify-center gap-2 bg-[#EF5B3F] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[#B5653A]"
           >
-            <span>Inquiry</span>
+            <span>{header.ctaLabel}</span>
             <ArrowRight className="h-4 w-4" aria-hidden="true" />
           </Link>
         </div>

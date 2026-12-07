@@ -2,9 +2,11 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { ChevronRight } from "lucide-react";
-import { PRODUCTS } from "@/lib/data";
+import { getPagesConfig, getProducts, getSiteConfig } from "@/lib/cms/store";
 import { ProductCatalogFilter } from "@/components/products/ProductCatalogFilter";
 import { ContactCta } from "@/components/home/ContactCta";
+
+export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
   title: "Products",
@@ -17,15 +19,20 @@ interface ProductsPageProps {
 }
 
 export default async function ProductsPage({ searchParams }: ProductsPageProps) {
-  const { category } = await searchParams;
+  const [{ category }, pages, products, site] = await Promise.all([
+    searchParams,
+    getPagesConfig(),
+    getProducts(),
+    getSiteConfig(),
+  ]);
+  const p = pages.productsPage;
 
   return (
     <div className="bg-white">
-      {/* Cinematic Products Hero Banner */}
       <section className="relative overflow-hidden bg-[#141414] py-16 text-white sm:py-20">
         <div className="pointer-events-none absolute inset-0" aria-hidden="true">
           <Image
-            src="/images/crousel3.jfif"
+            src={p.heroImage}
             alt=""
             fill
             priority
@@ -51,31 +58,28 @@ export default async function ProductsPage({ searchParams }: ProductsPageProps) 
           <div className="max-w-3xl">
             <p className="inline-flex items-center gap-2.5 text-xs font-bold tracking-[0.18em] text-[#EF5B3F] uppercase">
               <span className="h-0.5 w-6 bg-[#EF5B3F]" aria-hidden="true" />
-              <span>Export Catalog</span>
+              <span>{p.heroEyebrow}</span>
             </p>
             <h1 className="mt-3 font-serif text-3xl leading-[1.1] font-bold tracking-tight text-white uppercase sm:text-5xl">
-              Salt Natural Products
+              {p.heroTitle}
             </h1>
             <p className="mt-4 max-w-2xl text-base leading-relaxed text-neutral-200 sm:text-lg">
-              Manufacturer and worldwide exporter of Himalayan rock salt,
-              culinary cooking slabs, sculpted salt lamps, bath &amp; massage
-              salts, and livestock mineral licks.
+              {p.heroSubtitle}
             </p>
           </div>
         </div>
       </section>
 
-      {/* Main Filter & Catalog Grid */}
       <section className="py-12 sm:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <ProductCatalogFilter
-            products={PRODUCTS}
+            products={products}
             initialCategory={category ?? "all"}
           />
         </div>
       </section>
 
-      <ContactCta />
+      <ContactCta contactCta={site.homepage.contactCta} />
     </div>
   );
 }

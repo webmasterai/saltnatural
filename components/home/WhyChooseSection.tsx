@@ -1,54 +1,38 @@
 import { Gem, Globe, Handshake, Leaf } from "lucide-react";
 import { SectionHeading } from "@/components/ui/SectionHeading";
+import type { SiteConfig } from "@/lib/cms/types";
 
-const BENEFITS = [
-  {
-    icon: Gem,
-    title: "Premium Quality",
-    description:
-      "Hand-selected, batch-graded crystals inspected for consistent color, mesh size, and mineral purity.",
-  },
-  {
-    icon: Globe,
-    title: "Worldwide Export",
-    description:
-      "Dependable containerized and retail-ready logistics serving food, spa, and industrial buyers globally.",
-  },
-  {
-    icon: Leaf,
-    title: "100% Natural",
-    description:
-      "Unrefined Himalayan salt mined from ancient deposits with zero artificial additives or bleaching.",
-  },
-  {
-    icon: Handshake,
-    title: "Trusted Partner",
-    description:
-      "Mine-direct sourcing, transparent export documentation, and flexible private-label packaging.",
-  },
-];
+const ICONS = {
+  gem: Gem,
+  globe: Globe,
+  leaf: Leaf,
+  handshake: Handshake,
+};
 
-export function WhyChooseSection() {
+interface WhyChooseSectionProps {
+  whyChoose: SiteConfig["homepage"]["whyChoose"];
+}
+
+export function WhyChooseSection({ whyChoose }: WhyChooseSectionProps) {
   return (
     <section
-      aria-label="Why Choose Natural Salt"
+      aria-label={whyChoose.heading}
       className="border-t border-neutral-200 bg-[#EDEDED] py-16 sm:py-20"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeading
-          eyebrow="Our Advantage"
-          title="Why Choose Natural Salt"
+          eyebrow={whyChoose.eyebrow}
+          title={whyChoose.heading}
           align="center"
           className="mb-4"
         />
         <p className="mx-auto mb-12 max-w-2xl text-center text-sm leading-relaxed text-[#777777] sm:text-base">
-          Direct from the Khewra Salt Range to international food, wellness, and
-          agricultural markets—built on reliability and purity.
+          {whyChoose.subtitle}
         </p>
 
         <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
-          {BENEFITS.map((benefit) => {
-            const Icon = benefit.icon;
+          {whyChoose.benefits.map((benefit) => {
+            const Icon = ICONS[benefit.icon] ?? Gem;
             return (
               <div
                 key={benefit.title}

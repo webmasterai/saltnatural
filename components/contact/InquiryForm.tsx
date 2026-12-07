@@ -3,10 +3,11 @@
 import { useState, type FormEvent } from "react";
 import { CheckCircle2 } from "lucide-react";
 import { Button } from "@/components/ui/Button";
-import { PRODUCTS } from "@/lib/data";
+import type { ProductItem } from "@/lib/data";
 
 interface InquiryFormProps {
   initialProduct?: string;
+  products: ProductItem[];
 }
 
 const ORDER_VOLUMES = [
@@ -17,7 +18,7 @@ const ORDER_VOLUMES = [
   "Custom Bulk Requirement",
 ];
 
-export function InquiryForm({ initialProduct = "" }: InquiryFormProps) {
+export function InquiryForm({ initialProduct = "", products }: InquiryFormProps) {
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [company, setCompany] = useState("");
@@ -26,9 +27,10 @@ export function InquiryForm({ initialProduct = "" }: InquiryFormProps) {
   const [volume, setVolume] = useState("");
   const [message, setMessage] = useState("");
   const [error, setError] = useState("");
+  const [submitting, setSubmitting] = useState(false);
   const [submitted, setSubmitted] = useState(false);
 
-  const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
+  const handleSubmit = async (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
     setError("");
 
@@ -37,7 +39,31 @@ export function InquiryForm({ initialProduct = "" }: InquiryFormProps) {
       return;
     }
 
-    setSubmitted(true);
+    setSubmitting(true);
+    try {
+      const res = await fetch("/api/cms/inquiries", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          name,
+          email,
+          company,
+          destination,
+          product,
+          volume,
+          message,
+        }),
+      });
+      if (!res.ok) {
+        const data = (await res.json()) as { error?: string };
+        throw new Error(data.error || "Could not submit inquiry.");
+      }
+      setSubmitted(true);
+    } catch (err) {
+      setError(err instanceof Error ? err.message : "Could not submit inquiry.");
+    } finally {
+      setSubmitting(false);
+    }
   };
 
   if (submitted) {
@@ -52,13 +78,11 @@ export function InquiryForm({ initialProduct = "" }: InquiryFormProps) {
           aria-hidden="true"
         />
         <h2 className="mt-4 font-serif text-2xl font-bold text-[#2B2B2B]">
-          Export Inquiry Prepared
+          Export Inquiry Submitted
         </h2>
         <p className="mx-auto mt-2 max-w-md text-sm leading-relaxed text-[#777777]">
           Thank you, <span className="font-semibold text-[#2B2B2B]">{name}</span>.
-          Your export inquiry details have been recorded in this preview. Connect
-          your preferred email or CRM endpoint to route submissions to your
-          export desk.
+          Your export inquiry has been received by our team.
         </p>
         <div className="mt-6">
           <Button
@@ -205,7 +229,7 @@ export function InquiryForm({ initialProduct = "" }: InquiryFormProps) {
             className="w-full border border-neutral-300 bg-white px-3.5 py-2.5 text-sm text-[#2B2B2B]"
           >
             <option value="">Select a product line</option>
-            {PRODUCTS.map((item) => (
+            {products.map((item) => (
               <option key={item.slug} value={item.title}>
                 {item.title}
               </option>
@@ -257,8 +281,8 @@ export function InquiryForm({ initialProduct = "" }: InquiryFormProps) {
         />
       </div>
 
-      <Button type="submit" variant="primary" size="lg">
-        Submit Export Inquiry
+      <Button type="submit" variant="primary" size="lg" disabled={submitting}>
+        {submitting ? "Submitting..." : "Submit Export Inquiry"}
       </Button>
     </form>
   );
