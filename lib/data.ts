@@ -445,21 +445,6 @@ export const PRODUCTS: ProductItem[] = [
     grades: ["Oval Massage Stone", "Heart & Bar Shapes", "Assorted Spa Sets"],
   },
   {
-    slug: "bath-spa-salt",
-    categoryKey: "bath-salt",
-    group: "wellness-spa",
-    groupLabel: "Wellness, Spa & Livestock",
-    title: "Natural Bath Salt Chunks & Massage",
-    shortDescription: "Relax, exfoliate, and rejuvenate naturally.",
-    fullDescription:
-      "Pure Himalayan bath salt chunks, sole crystals, and smooth-polished massage stones crafted for spas, resorts, and personal-care formulators.",
-    image: "/images/bath-and-spa-salt.jpg",
-    alt: "Pink Himalayan bath salt crystals and spa accessories",
-    applications: ["Mineral bath soaks", "Warm salt stone massage", "Body scrubs & spas"],
-    packagingOptions: ["1 kg – 5 kg spa tubs", "25 kg bulk sacks", "Private-label pouches"],
-    grades: ["Bath Chunks (1–3 cm)", "Fine Exfoliating", "Polished Massage Stones"],
-  },
-  {
     slug: "salt-ball",
     categoryKey: "salt-ball",
     group: "wellness-spa",

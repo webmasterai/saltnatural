@@ -160,7 +160,7 @@ export const DEFAULT_SITE_CONFIG: SiteConfig = {
         "crystal-white-table-salt",
         "salt-lamps-decor",
         "salt-cooking-slabs",
-        "bath-spa-salt",
+        "natural-bath-salt-chunks",
         "animal-lick-salt",
       ],
     },
