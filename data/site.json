@@ -1,0 +1,355 @@
+{
+  "seo": {
+    "siteName": "Natural Salt",
+    "defaultTitle": "Natural Salt | Pure Himalayan Salt for the World",
+    "titleTemplate": "%s | Natural Salt",
+    "defaultDescription": "Natural Salt is an international Himalayan salt manufacturer and exporter sourcing pure rock salt, crystal white table salt, salt lamps, bath salts, and architectural salt tiles from Khewra Mines."
+  },
+  "header": {
+    "logo": "/images/natural-salt-logo.png",
+    "logoAlt": "Natural Salt",
+    "ctaLabel": "Inquiry",
+    "ctaHref": "/contact#inquiry",
+    "navItems": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "About Us",
+        "href": "/about"
+      },
+      {
+        "label": "Products",
+        "href": "/products",
+        "hasMegaMenu": true
+      },
+      {
+        "label": "Salt Mines",
+        "href": "/salt-mines"
+      },
+      {
+        "label": "Medical Benefits",
+        "href": "/medical-benefits"
+      },
+      {
+        "label": "Contact Us",
+        "href": "/contact"
+      }
+    ],
+    "megaMenuColumns": [
+      {
+        "heading": "Edible & Mineral Salts",
+        "items": [
+          {
+            "label": "Rock Salt",
+            "href": "/products?category=rock-salt"
+          },
+          {
+            "label": "Light Pink Salt",
+            "href": "/products?category=light-pink-salt"
+          },
+          {
+            "label": "Dark Pink Salt Granules",
+            "href": "/products?category=dark-pink-granules"
+          },
+          {
+            "label": "Dark Pink Salt Fine",
+            "href": "/products?category=dark-pink-fine"
+          },
+          {
+            "label": "White Crystal Granules",
+            "href": "/products?category=white-crystal-granules"
+          },
+          {
+            "label": "Black Color Salt",
+            "href": "/products?category=black-salt"
+          },
+          {
+            "label": "Black Salt Fine (25 Mesh)",
+            "href": "/products?category=black-salt-fine"
+          },
+          {
+            "label": "Natural Table Salt Grind",
+            "href": "/products?category=natural-table-salt-grind"
+          },
+          {
+            "label": "Salt Cooking Slabs",
+            "href": "/products?category=cooking-slabs"
+          },
+          {
+            "label": "Natural Salt Slab",
+            "href": "/products?category=salt-slab"
+          },
+          {
+            "label": "Natural Salt Tile",
+            "href": "/products?category=natural-salt-tile"
+          }
+        ]
+      },
+      {
+        "heading": "Salt Lamps & Décor",
+        "items": [
+          {
+            "label": "Christmas Tree Salt Lamp",
+            "href": "/products?category=christmas-tree-lamp"
+          },
+          {
+            "label": "Mushroom Salt Lamps",
+            "href": "/products?category=mushroom-lamp"
+          },
+          {
+            "label": "Salt Lamps (Animals Crafted)",
+            "href": "/products?category=animal-lamps"
+          },
+          {
+            "label": "Salt Lamp Bowl",
+            "href": "/products?category=lamp-bowl"
+          },
+          {
+            "label": "Crafted Candle Holders",
+            "href": "/products?category=candle-holders"
+          },
+          {
+            "label": "Salt Natural T-Light",
+            "href": "/products?category=salt-t-light"
+          },
+          {
+            "label": "Crafted Salt Oil Burners",
+            "href": "/products?category=salt-oil-burners"
+          }
+        ]
+      },
+      {
+        "heading": "Wellness, Spa & Livestock",
+        "items": [
+          {
+            "label": "Natural Bath Salt Chunks",
+            "href": "/products?category=bath-salt"
+          },
+          {
+            "label": "Salt Ball",
+            "href": "/products?category=salt-ball"
+          },
+          {
+            "label": "Salt Crystal (Bean & Egg Size)",
+            "href": "/products?category=salt-crystal-bean-egg"
+          },
+          {
+            "label": "Salt Massage",
+            "href": "/products?category=salt-massage"
+          },
+          {
+            "label": "Animal Salt Licks Products",
+            "href": "/products?category=animal-licks"
+          }
+        ]
+      }
+    ],
+    "megaMenuSpotlight": {
+      "eyebrow": "Export & Private Label",
+      "title": "Direct from Khewra Salt Mines",
+      "description": "In-house packing unit and QC department supplying bulk bags, retail pouches, and custom-carved salt lamps worldwide.",
+      "primaryCtaLabel": "View All Products",
+      "primaryCtaHref": "/products",
+      "secondaryCtaLabel": "Request Bulk Quote",
+      "secondaryCtaHref": "/contact#inquiry"
+    }
+  },
+  "footer": {
+    "logo": "/images/natural-salt-logo.png",
+    "description": "We introduce ourselves as a leading manufacturer and worldwide exporter of Himalayan salt & salt products such as natural lamps, crafted lamps, natural & crafted salt lumps, granulated salt, etc.",
+    "quickLinks": [
+      {
+        "label": "Rock Salt",
+        "href": "/products?category=rock-salt"
+      },
+      {
+        "label": "Natural Salt",
+        "href": "/products"
+      },
+      {
+        "label": "Black Color Salt",
+        "href": "/products?category=black-salt"
+      },
+      {
+        "label": "Salt Mines",
+        "href": "/salt-mines"
+      },
+      {
+        "label": "Medical Benefits",
+        "href": "/medical-benefits"
+      }
+    ],
+    "bottomLinks": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "About Us",
+        "href": "/about"
+      },
+      {
+        "label": "Products",
+        "href": "/products"
+      },
+      {
+        "label": "Contact Us",
+        "href": "/contact"
+      }
+    ],
+    "contact": {
+      "mob1": "+92-300-7674041",
+      "mob2": "+92 333 222 8221",
+      "md": "Mian Kabir Ahmad",
+      "infoEmail": "info@saltnatural.com",
+      "personalEmail": "miankabirahmad@gmail.com"
+    },
+    "headOffice": {
+      "companyName": "Mian Kabir International",
+      "address": "Karimia Building Khewra (Distt. Jhelum), Pakistan.",
+      "phone": "+92-544-231147",
+      "fax": "+92-544-231616"
+    },
+    "copyrightText": "Natural Salt. All Rights Reserved."
+  },
+  "whatsapp": {
+    "enabled": true,
+    "number": "923007674041",
+    "label": "Chat with Natural Salt on WhatsApp"
+  },
+  "homepage": {
+    "heroSlides": [
+      {
+        "number": "01",
+        "heading": "PURE HIMALAYAN SALT FOR THE WORLD",
+        "description": "Natural Goodness • Global Quality • Sustainable Future",
+        "ctaLabel": "Explore Our Products",
+        "ctaHref": "/products",
+        "bottomTitle": "Himalayan Origin",
+        "bottomSubtitle": "Pure pink salt crystals sourced from the foothills of the Himalayas.",
+        "image": "/images/crousel-1.jfif",
+        "alt": "Pink Himalayan salt crystals in a brass scoop with snow-capped Himalayan mountains"
+      },
+      {
+        "number": "02",
+        "heading": "FROM THE HEART OF KHEWRA MINES",
+        "description": "Discover the natural heritage and purity of Himalayan salt from Pakistan.",
+        "ctaLabel": "Explore Salt Mines",
+        "ctaHref": "/salt-mines",
+        "bottomTitle": "Khewra Salt Mines",
+        "bottomSubtitle": "Ancient marine halite seams hand-selected for consistent purity.",
+        "image": "/images/crousel2.jfif",
+        "alt": "Illuminated arched tunnel inside the Khewra Salt Mines in Pakistan"
+      },
+      {
+        "number": "03",
+        "heading": "PREMIUM HIMALAYAN SALT PRODUCTS",
+        "description": "Quality salt solutions for global markets and diverse industries.",
+        "ctaLabel": "View Our Products",
+        "ctaHref": "/products",
+        "bottomTitle": "Culinary & Industrial Grades",
+        "bottomSubtitle": "Fine, coarse, and custom-sieved rock and crystal white salts.",
+        "image": "/images/crousel3.jfif",
+        "alt": "Wooden bowls filled with pink Himalayan rock salt and crystal white table salt"
+      },
+      {
+        "number": "04",
+        "heading": "NATURE'S BEAUTY, GLOBAL QUALITY",
+        "description": "Bringing the natural beauty of Himalayan salt to the world.",
+        "ctaLabel": "Discover Our Products",
+        "ctaHref": "/products#salt-lamps-decor",
+        "bottomTitle": "Salt Lamps & Décor",
+        "bottomSubtitle": "Hand-carved amber-glowing salt lamps and architectural wellness pieces.",
+        "image": "/images/crousel4.jfif",
+        "alt": "Warm glowing hand-carved Himalayan salt lamp in a modern living room"
+      }
+    ],
+    "about": {
+      "eyebrow": "About Natural Salt",
+      "heading": "From the Heart of Khewra Mines",
+      "description": "We are a leading exporter of premium Himalayan salt, sourced from the world-famous Khewra Salt Mines in Pakistan. Our commitment is to deliver pure, natural, and high-quality salt to clients around the globe.",
+      "image": "/images/khewra-salt-mine.jpg",
+      "imageAlt": "Illuminated salt crystal tunnel inside the Khewra Salt Mines",
+      "ctaLabel": "Learn More",
+      "ctaHref": "/about",
+      "highlights": [
+        {
+          "title": "Direct Mine Access",
+          "description": "Sourced directly from Khewra Salt Mines for consistent purity and supply."
+        },
+        {
+          "title": "Global Export Network",
+          "description": "Containerized bulk and retail shipments to international B2B partners."
+        },
+        {
+          "title": "Custom Packaging",
+          "description": "Flexible food-grade pouches, jars, grinders, and bulk totes tailored to your market."
+        }
+      ]
+    },
+    "productsSection": {
+      "eyebrow": "Our Expertise",
+      "heading": "Premium Salt Products",
+      "featuredSlugs": [
+        "himalayan-rock-salt",
+        "crystal-white-table-salt",
+        "salt-lamps-decor",
+        "salt-cooking-slabs",
+        "natural-bath-salt-chunks",
+        "animal-lick-salt"
+      ]
+    },
+    "vision": {
+      "eyebrow": "Our Vision",
+      "heading": "To be the world's most trusted supplier of Himalayan Salt.",
+      "backgroundImage": "/images/khewra-vision-bg.jpg",
+      "ctaLabel": "Get Connected",
+      "ctaHref": "/contact#inquiry"
+    },
+    "saltTherapy": {
+      "eyebrow": "Salt Room Therapy",
+      "heading": "Breathe Wellness, Live Better",
+      "description": "Experience the natural benefits of Himalayan salt through halotherapy—a holistic environment crafted with backlit salt bricks and therapeutic mineral air for respiratory comfort and overall well-being.",
+      "image": "/images/breathe-wellness-live-better.jpg",
+      "imageAlt": "Serene Himalayan salt therapy room with glowing pink salt brick walls and lounge chairs",
+      "ctaLabel": "Learn More",
+      "ctaHref": "/medical-benefits"
+    },
+    "whyChoose": {
+      "eyebrow": "Our Advantage",
+      "heading": "Why Choose Natural Salt",
+      "subtitle": "Direct from the Khewra Salt Range to international food, wellness, and agricultural markets—built on reliability and purity.",
+      "benefits": [
+        {
+          "icon": "gem",
+          "title": "Premium Quality",
+          "description": "Hand-selected, batch-graded crystals inspected for consistent color, mesh size, and mineral purity."
+        },
+        {
+          "icon": "globe",
+          "title": "Worldwide Export",
+          "description": "Dependable containerized and retail-ready logistics serving food, spa, and industrial buyers globally."
+        },
+        {
+          "icon": "leaf",
+          "title": "100% Natural",
+          "description": "Unrefined Himalayan salt mined from ancient deposits with zero artificial additives or bleaching."
+        },
+        {
+          "icon": "handshake",
+          "title": "Trusted Partner",
+          "description": "Mine-direct sourcing, transparent export documentation, and flexible private-label packaging."
+        }
+      ]
+    },
+    "contactCta": {
+      "eyebrow": "Global B2B Export Desk",
+      "heading": "Ready to Source Pure Himalayan Salt?",
+      "description": "Partner with Natural Salt for bulk containers, private-label packaging, and consistent mine-direct supply.",
+      "ctaLabel": "Start an Inquiry",
+      "ctaHref": "/contact#inquiry"
+    }
+  }
+}
