@@ -104,30 +104,6 @@ export default async function ProductDetailPage({
             </Link>
           </div>
         </div>
-
-        {product.gallery && product.gallery.length > 0 && (
-          <div className="mt-12 border-t border-neutral-200 pt-10">
-            <h3 className="mb-5 font-serif text-xl font-bold text-[#2B2B2B]">
-              Product Gallery
-            </h3>
-            <div className="grid grid-cols-2 gap-4 sm:grid-cols-4">
-              {product.gallery.map((imgSrc, idx) => (
-                <div
-                  key={`${imgSrc}-${idx}`}
-                  className="relative aspect-square overflow-hidden border border-neutral-200 bg-[#141414]"
-                >
-                  <Image
-                    src={imgSrc}
-                    alt={`${product.title} view ${idx + 1}`}
-                    fill
-                    className="object-cover transition-transform duration-300 hover:scale-105"
-                    sizes="(max-width: 640px) 50vw, 25vw"
-                  />
-                </div>
-              ))}
-            </div>
-          </div>
-        )}
       </section>
 
       {/* Main Product Detail */}
@@ -225,7 +201,7 @@ export default async function ProductDetailPage({
         </div>
 
         {product.gallery && product.gallery.length > 0 && (
-          <div className="mt-12 border-t border-neutral-200 pt-10">
+          <div className="mx-auto mt-14 max-w-7xl border-t border-neutral-200 px-4 pt-10 sm:px-6 lg:px-8">
             <h3 className="mb-5 font-serif text-xl font-bold text-[#2B2B2B]">
               Product Gallery
             </h3>
@@ -233,7 +209,7 @@ export default async function ProductDetailPage({
               {product.gallery.map((imgSrc, idx) => (
                 <div
                   key={`${imgSrc}-${idx}`}
-                  className="relative aspect-square overflow-hidden border border-neutral-200 bg-[#141414]"
+                  className="relative aspect-square overflow-hidden border border-neutral-200 bg-[#141414] shadow-sm"
                 >
                   <Image
                     src={imgSrc}
