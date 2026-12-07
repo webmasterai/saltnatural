@@ -53,7 +53,7 @@ export function NavigationFooterEditor({
           type="button"
           disabled={!canEdit || saving}
           onClick={handleSave}
-          className="inline-flex items-center gap-2 bg-[#0B4F30] px-5 py-2 text-xs font-semibold text-white hover:bg-[#083D25] disabled:opacity-50"
+          className="inline-flex items-center gap-2 bg-[#EF5B3F] px-5 py-2 text-xs font-semibold text-white hover:bg-[#B5653A] disabled:opacity-50"
         >
           <Save className="h-4 w-4" />
           <span>{saving ? "Saving..." : "Save Changes"}</span>
@@ -109,7 +109,7 @@ export function NavigationFooterEditor({
                     },
                   })
                 }
-                className="inline-flex items-center gap-1 border border-[#0B4F30] px-3 py-1 text-xs font-semibold text-[#0B4F30]"
+                className="inline-flex items-center gap-1 border border-[#EF5B3F] px-3 py-1 text-xs font-semibold text-[#EF5B3F]"
               >
                 <Plus className="h-3.5 w-3.5" /> Add Link
               </button>

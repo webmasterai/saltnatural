@@ -45,7 +45,7 @@ export function PagesEditor({ pages, media, canEdit, onSave }: PagesEditorProps)
               onClick={() => setTab(t.id)}
               className={`px-3.5 py-2 text-xs font-semibold transition-colors ${
                 tab === t.id
-                  ? "bg-[#0B4F30] text-white"
+                  ? "bg-[#EF5B3F] text-white"
                   : "bg-neutral-100 text-neutral-700 hover:bg-neutral-200"
               }`}
             >
@@ -58,7 +58,7 @@ export function PagesEditor({ pages, media, canEdit, onSave }: PagesEditorProps)
           type="button"
           disabled={!canEdit || saving}
           onClick={handleSave}
-          className="inline-flex items-center gap-2 bg-[#0B4F30] px-5 py-2 text-xs font-semibold text-white hover:bg-[#083D25] disabled:opacity-50"
+          className="inline-flex items-center gap-2 bg-[#EF5B3F] px-5 py-2 text-xs font-semibold text-white hover:bg-[#B5653A] disabled:opacity-50"
         >
           <Save className="h-4 w-4" />
           <span>{saving ? "Saving..." : "Save Page Content"}</span>

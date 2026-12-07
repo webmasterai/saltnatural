@@ -84,7 +84,7 @@ export function ProductsEditor({
             type="button"
             disabled={!canEdit}
             onClick={handleAdd}
-            className="inline-flex items-center gap-1 bg-[#0B4F30] px-3 py-1.5 text-xs font-semibold text-white hover:bg-[#083D25] disabled:opacity-50"
+            className="inline-flex items-center gap-1 bg-[#EF5B3F] px-3 py-1.5 text-xs font-semibold text-white hover:bg-[#B5653A] disabled:opacity-50"
           >
             <Plus className="h-3.5 w-3.5" />
             <span>Add Product</span>
@@ -99,7 +99,7 @@ export function ProductsEditor({
               onClick={() => setSelectedIdx(idx)}
               className={`flex w-full items-center gap-3 border p-2.5 text-left transition-colors ${
                 idx === selectedIdx
-                  ? "border-[#0B4F30] bg-[#0B4F30]/5"
+                  ? "border-[#EF5B3F] bg-[#EF5B3F]/5"
                   : "border-neutral-200 hover:bg-neutral-50"
               }`}
             >
@@ -146,7 +146,7 @@ export function ProductsEditor({
                 type="button"
                 disabled={!canEdit || saving}
                 onClick={handleSave}
-                className="inline-flex items-center gap-1.5 bg-[#0B4F30] px-5 py-2 text-xs font-semibold text-white hover:bg-[#083D25] disabled:opacity-50"
+                className="inline-flex items-center gap-1.5 bg-[#EF5B3F] px-5 py-2 text-xs font-semibold text-white hover:bg-[#B5653A] disabled:opacity-50"
               >
                 <Save className="h-4 w-4" />
                 <span>{saving ? "Saving..." : "Save All Products"}</span>
@@ -184,7 +184,7 @@ export function ProductsEditor({
                     groupLabel: found?.label || active.groupLabel,
                   });
                 }}
-                className="w-full border border-neutral-300 bg-white px-3 py-2 text-sm text-neutral-900 focus:border-[#0B4F30] focus:outline-none"
+                className="w-full border border-neutral-300 bg-white px-3 py-2 text-sm text-neutral-900 focus:border-[#EF5B3F] focus:outline-none"
               >
                 {GROUPS.map((g) => (
                   <option key={g.id} value={g.id}>

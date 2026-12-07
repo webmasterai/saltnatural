@@ -176,7 +176,7 @@ export function CmsAdminShell({
   ];
 
   return (
-    <div className="flex min-h-screen bg-[#F4F6F5] text-neutral-900">
+    <div className="flex min-h-screen bg-[#EDEDED] text-neutral-900">
       {/* Mobile Sidebar Backdrop */}
       {sidebarOpen && (
         <div
@@ -186,9 +186,9 @@ export function CmsAdminShell({
         />
       )}
 
-      {/* Dark Forest Green Sidebar */}
+      {/* Near-Black Sidebar Matching Website Theme */}
       <aside
-        className={`fixed inset-y-0 left-0 z-50 flex w-64 flex-col bg-[#0B4F30] text-white transition-transform duration-200 lg:static lg:translate-x-0 ${
+        className={`fixed inset-y-0 left-0 z-50 flex w-64 flex-col bg-[#141414] text-white transition-transform duration-200 lg:static lg:translate-x-0 ${
           sidebarOpen ? "translate-x-0" : "-translate-x-full"
         }`}
       >
@@ -231,8 +231,8 @@ export function CmsAdminShell({
                 }}
                 className={`flex w-full items-center justify-between px-3.5 py-2.5 text-left text-sm font-medium transition-colors ${
                   isActive
-                    ? "bg-white font-semibold text-[#0B4F30]"
-                    : "text-white/85 hover:bg-white/10 hover:text-white"
+                    ? "bg-[#EF5B3F] font-semibold text-white"
+                    : "text-neutral-300 hover:bg-white/10 hover:text-white"
                 }`}
               >
                 <span className="flex items-center gap-3">
@@ -243,7 +243,7 @@ export function CmsAdminShell({
                   <span
                     className={`px-2 py-0.5 text-[11px] font-bold ${
                       isActive
-                        ? "bg-[#0B4F30] text-white"
+                        ? "bg-[#EF5B3F] text-white"
                         : "bg-white/20 text-white"
                     }`}
                   >
@@ -294,14 +294,14 @@ export function CmsAdminShell({
             <Link
               href="/"
               target="_blank"
-              className="inline-flex items-center gap-1.5 text-xs font-semibold text-neutral-700 hover:text-[#0B4F30]"
+              className="inline-flex items-center gap-1.5 text-xs font-semibold text-neutral-700 hover:text-[#EF5B3F]"
             >
               <span>View Website</span>
               <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
             </Link>
 
             <div className="flex items-center gap-2.5 border-l border-neutral-200 pl-5">
-              <div className="flex h-8 w-8 items-center justify-center rounded-full bg-[#0B4F30] text-xs font-bold text-white">
+              <div className="flex h-8 w-8 items-center justify-center rounded-full bg-[#EF5B3F] text-xs font-bold text-white">
                 {user.name.slice(0, 1).toUpperCase()}
               </div>
               <div className="hidden sm:block">
@@ -316,7 +316,7 @@ export function CmsAdminShell({
         {toast && (
           <div
             role="status"
-            className="fixed right-5 bottom-5 z-50 border border-[#0B4F30] bg-[#0B4F30] px-5 py-3 text-xs font-semibold text-white shadow-lg"
+            className="fixed right-5 bottom-5 z-50 border border-[#EF5B3F] bg-[#EF5B3F] px-5 py-3 text-xs font-semibold text-white shadow-lg"
           >
             {toast}
           </div>
@@ -368,7 +368,7 @@ export function CmsAdminShell({
                     <button
                       type="button"
                       onClick={() => setSection("enquiries")}
-                      className="text-xs font-semibold text-[#0B4F30] hover:underline"
+                      className="text-xs font-semibold text-[#EF5B3F] hover:underline"
                     >
                       View all
                     </button>
@@ -409,7 +409,7 @@ export function CmsAdminShell({
                     <button
                       type="button"
                       onClick={() => setSection("pages")}
-                      className="text-xs font-semibold text-[#0B4F30] hover:underline"
+                      className="text-xs font-semibold text-[#EF5B3F] hover:underline"
                     >
                       View pages
                     </button>
@@ -450,7 +450,7 @@ export function CmsAdminShell({
                   <button
                     type="button"
                     onClick={() => setSection("products")}
-                    className="bg-[#0B4F30] px-4 py-2 text-xs font-semibold text-white hover:bg-[#083D25]"
+                    className="bg-[#EF5B3F] px-4 py-2 text-xs font-semibold text-white hover:bg-[#B5653A]"
                   >
                     + Manage Products
                   </button>

@@ -33,7 +33,7 @@ export function FieldInput({
         value={value}
         onChange={(e) => onChange(e.target.value)}
         placeholder={placeholder}
-        className="w-full border border-neutral-300 bg-white px-3 py-2 text-sm text-neutral-900 focus:border-[#0B4F30] focus:outline-none"
+        className="w-full border border-neutral-300 bg-white px-3 py-2 text-sm text-neutral-900 focus:border-[#EF5B3F] focus:outline-none"
       />
     </div>
   );
@@ -59,7 +59,7 @@ export function FieldTextarea({
         rows={rows}
         value={value}
         onChange={(e) => onChange(e.target.value)}
-        className="w-full border border-neutral-300 bg-white px-3 py-2 text-sm text-neutral-900 focus:border-[#0B4F30] focus:outline-none"
+        className="w-full border border-neutral-300 bg-white px-3 py-2 text-sm text-neutral-900 focus:border-[#EF5B3F] focus:outline-none"
       />
     </div>
   );
@@ -94,12 +94,12 @@ export function ImagePickerField({
           type="text"
           value={value}
           onChange={(e) => onChange(e.target.value)}
-          className="min-w-[180px] flex-1 border border-neutral-300 bg-white px-3 py-2 text-sm text-neutral-900 focus:border-[#0B4F30] focus:outline-none"
+          className="min-w-[180px] flex-1 border border-neutral-300 bg-white px-3 py-2 text-sm text-neutral-900 focus:border-[#EF5B3F] focus:outline-none"
         />
         <button
           type="button"
           onClick={() => setOpen(true)}
-          className="inline-flex items-center gap-1.5 border border-[#0B4F30] bg-white px-3 py-2 text-xs font-semibold text-[#0B4F30] hover:bg-[#0B4F30] hover:text-white"
+          className="inline-flex items-center gap-1.5 border border-[#EF5B3F] bg-white px-3 py-2 text-xs font-semibold text-[#EF5B3F] hover:bg-[#EF5B3F] hover:text-white"
         >
           <ImageIcon className="h-3.5 w-3.5" />
           <span>Choose Image</span>
@@ -132,8 +132,8 @@ export function ImagePickerField({
                   }}
                   className={`group overflow-hidden border text-left transition-all ${
                     value === file.url
-                      ? "border-2 border-[#0B4F30]"
-                      : "border-neutral-200 hover:border-[#0B4F30]"
+                      ? "border-2 border-[#EF5B3F]"
+                      : "border-neutral-200 hover:border-[#EF5B3F]"
                   }`}
                 >
                   <div className="aspect-[4/3] w-full overflow-hidden bg-neutral-100">

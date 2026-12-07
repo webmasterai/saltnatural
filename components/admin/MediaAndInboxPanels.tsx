@@ -63,7 +63,7 @@ export function MediaLibraryPanel({
           </p>
         </div>
         <label
-          className={`inline-flex cursor-pointer items-center gap-2 bg-[#0B4F30] px-4 py-2 text-xs font-semibold text-white hover:bg-[#083D25] ${
+          className={`inline-flex cursor-pointer items-center gap-2 bg-[#EF5B3F] px-4 py-2 text-xs font-semibold text-white hover:bg-[#B5653A] ${
             !canEdit || uploading ? "pointer-events-none opacity-50" : ""
           }`}
         >
@@ -103,7 +103,7 @@ export function MediaLibraryPanel({
                     navigator.clipboard.writeText(file.url);
                     onToast(`Copied ${file.url}`);
                   }}
-                  className="inline-flex items-center gap-1 text-[11px] font-semibold text-[#0B4F30] hover:underline"
+                  className="inline-flex items-center gap-1 text-[11px] font-semibold text-[#EF5B3F] hover:underline"
                 >
                   <Copy className="h-3 w-3" /> Copy URL
                 </button>
@@ -348,7 +348,7 @@ export function UsersRolesPanel({
           </div>
           <button
             type="submit"
-            className="inline-flex items-center gap-1.5 bg-[#0B4F30] px-4 py-2 text-xs font-semibold text-white hover:bg-[#083D25]"
+            className="inline-flex items-center gap-1.5 bg-[#EF5B3F] px-4 py-2 text-xs font-semibold text-white hover:bg-[#B5653A]"
           >
             <Plus className="h-4 w-4" />
             <span>Create Admin User</span>
@@ -372,7 +372,7 @@ export function UsersRolesPanel({
                 <p className="text-sm font-bold text-neutral-900">
                   {u.name}{" "}
                   {u.id === currentUser.id && (
-                    <span className="ml-1 text-xs font-normal text-[#0B4F30]">
+                    <span className="ml-1 text-xs font-normal text-[#EF5B3F]">
                       (You)
                     </span>
                   )}
@@ -464,7 +464,7 @@ export function ProfileSecurityPanel({
       className="max-w-xl space-y-5 border border-neutral-200 bg-white p-6"
     >
       <div className="flex items-center gap-2.5 border-b border-neutral-100 pb-3">
-        <KeyRound className="h-5 w-5 text-[#0B4F30]" />
+        <KeyRound className="h-5 w-5 text-[#EF5B3F]" />
         <h3 className="text-sm font-bold text-neutral-900">
           My Profile &amp; Change Password
         </h3>
@@ -509,7 +509,7 @@ export function ProfileSecurityPanel({
       <button
         type="submit"
         disabled={saving}
-        className="bg-[#0B4F30] px-5 py-2.5 text-xs font-semibold text-white hover:bg-[#083D25] disabled:opacity-50"
+        className="bg-[#EF5B3F] px-5 py-2.5 text-xs font-semibold text-white hover:bg-[#B5653A] disabled:opacity-50"
       >
         {saving ? "Saving..." : "Save Profile & Security"}
       </button>

@@ -39,27 +39,27 @@ export default function AdminLoginPage() {
   };
 
   return (
-    <div className="flex min-h-screen flex-col items-center justify-center bg-[#F4F6F5] px-4 py-12">
-      <div className="w-full max-w-md border border-neutral-200 bg-white p-8 shadow-sm">
-        <div className="mb-6 flex items-center justify-between border-b border-neutral-100 pb-5">
+    <div className="flex min-h-screen flex-col items-center justify-center bg-[#EDEDED] px-4 py-12">
+      <div className="w-full max-w-md border border-neutral-200 border-t-4 border-t-[#EF5B3F] bg-white p-8 shadow-sm">
+        <div className="mb-6 flex flex-col items-center border-b border-neutral-100 pb-5 text-center">
           <Image
             src="/images/natural-salt-logo.png"
             alt="Natural Salt"
             width={105}
             height={61}
             priority
-            className="h-10 w-auto object-contain"
+            className="h-12 w-auto object-contain"
           />
-          <span className="inline-flex items-center gap-1.5 bg-[#0B4F30] px-2.5 py-1 text-xs font-bold tracking-wider text-white uppercase">
-            <Lock className="h-3.5 w-3.5" aria-hidden="true" />
-            <span>CMS</span>
+          <span className="mt-3 inline-flex items-center gap-1.5 bg-[#141414] px-3 py-1 text-[11px] font-bold tracking-widest text-white uppercase">
+            <Lock className="h-3 w-3 text-[#EF5B3F]" aria-hidden="true" />
+            <span>CMS Portal</span>
           </span>
         </div>
 
-        <h1 className="text-xl font-bold text-[#1F2937]">
+        <h1 className="text-center font-serif text-2xl font-bold text-[#2B2B2B]">
           Content Management Login
         </h1>
-        <p className="mt-1 text-sm text-neutral-500">
+        <p className="mt-1 text-center text-sm text-[#777777]">
           Sign in to manage Natural Salt pages, products, media, and settings.
         </p>
 
@@ -76,7 +76,7 @@ export default function AdminLoginPage() {
           <div>
             <label
               htmlFor="cms-email"
-              className="mb-1.5 block text-xs font-semibold tracking-wider text-neutral-700 uppercase"
+              className="mb-1.5 block text-xs font-semibold tracking-wider text-[#2B2B2B] uppercase"
             >
               Email Address
             </label>
@@ -87,15 +87,15 @@ export default function AdminLoginPage() {
               autoComplete="email"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              placeholder="admin@saltnatural.com"
-              className="w-full border border-neutral-300 px-3.5 py-2.5 text-sm text-neutral-900 focus:border-[#0B4F30] focus:outline-none"
+              placeholder="Enter your email"
+              className="w-full border border-neutral-300 bg-white px-3.5 py-2.5 text-sm text-[#2B2B2B] focus:border-[#EF5B3F] focus:outline-none"
             />
           </div>
 
           <div>
             <label
               htmlFor="cms-password"
-              className="mb-1.5 block text-xs font-semibold tracking-wider text-neutral-700 uppercase"
+              className="mb-1.5 block text-xs font-semibold tracking-wider text-[#2B2B2B] uppercase"
             >
               Password
             </label>
@@ -107,30 +107,23 @@ export default function AdminLoginPage() {
               value={password}
               onChange={(e) => setPassword(e.target.value)}
               placeholder="Enter your password"
-              className="w-full border border-neutral-300 px-3.5 py-2.5 text-sm text-neutral-900 focus:border-[#0B4F30] focus:outline-none"
+              className="w-full border border-neutral-300 bg-white px-3.5 py-2.5 text-sm text-[#2B2B2B] focus:border-[#EF5B3F] focus:outline-none"
             />
           </div>
 
           <button
             type="submit"
             disabled={loading}
-            className="w-full bg-[#0B4F30] px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#083D25] disabled:opacity-60"
+            className="w-full bg-[#EF5B3F] px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#B5653A] disabled:opacity-60"
           >
             {loading ? "Signing in..." : "Sign In to CMS"}
           </button>
         </form>
 
-        <div className="mt-6 border-t border-neutral-100 pt-4 text-xs text-neutral-500">
-          <p>
-            Default initial login: <code className="font-mono text-neutral-700">admin@saltnatural.com</code> /{" "}
-            <code className="font-mono text-neutral-700">NaturalSalt@2026</code> (change in{" "}
-            <strong>My Profile &amp; Security</strong> after signing in).
-          </p>
-          <p className="mt-2">
-            <Link href="/" className="font-semibold text-[#0B4F30] hover:underline">
-              &larr; Back to Natural Salt Website
-            </Link>
-          </p>
+        <div className="mt-6 border-t border-neutral-100 pt-4 text-center text-xs text-[#777777]">
+          <Link href="/" className="font-semibold text-[#EF5B3F] hover:text-[#B5653A] hover:underline">
+            &larr; Back to Natural Salt Website
+          </Link>
         </div>
       </div>
     </div>

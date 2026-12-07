@@ -56,7 +56,7 @@ export function HomepageEditor({ site, media, canEdit, onSave }: HomepageEditorP
               onClick={() => setTab(t.id)}
               className={`px-3.5 py-2 text-xs font-semibold transition-colors ${
                 tab === t.id
-                  ? "bg-[#0B4F30] text-white"
+                  ? "bg-[#EF5B3F] text-white"
                   : "bg-neutral-100 text-neutral-700 hover:bg-neutral-200"
               }`}
             >
@@ -69,7 +69,7 @@ export function HomepageEditor({ site, media, canEdit, onSave }: HomepageEditorP
           type="button"
           disabled={!canEdit || saving}
           onClick={handleSave}
-          className="inline-flex items-center gap-2 bg-[#0B4F30] px-5 py-2 text-xs font-semibold text-white hover:bg-[#083D25] disabled:opacity-50"
+          className="inline-flex items-center gap-2 bg-[#EF5B3F] px-5 py-2 text-xs font-semibold text-white hover:bg-[#B5653A] disabled:opacity-50"
         >
           <Save className="h-4 w-4" />
           <span>{saving ? "Saving..." : "Save Homepage"}</span>
@@ -201,7 +201,7 @@ export function HomepageEditor({ site, media, canEdit, onSave }: HomepageEditorP
                 ],
               })
             }
-            className="inline-flex items-center gap-2 border border-dashed border-[#0B4F30] bg-white px-4 py-2.5 text-xs font-semibold text-[#0B4F30] hover:bg-[#0B4F30] hover:text-white"
+            className="inline-flex items-center gap-2 border border-dashed border-[#EF5B3F] bg-white px-4 py-2.5 text-xs font-semibold text-[#EF5B3F] hover:bg-[#EF5B3F] hover:text-white"
           >
             <Plus className="h-4 w-4" />
             <span>Add Carousel Slide</span>
