@@ -267,9 +267,11 @@ export function ProductCatalogFilter({
               </div>
 
               <div className="flex flex-1 flex-col p-6">
-                <h2 className="font-serif text-xl font-bold text-[#2B2B2B]">
-                  {product.title}
-                </h2>
+                <Link href={`/products/${product.slug}`} className="group-hover:text-[#EF5B3F]">
+                  <h2 className="font-serif text-xl font-bold text-[#2B2B2B] transition-colors group-hover:text-[#EF5B3F]">
+                    {product.title}
+                  </h2>
+                </Link>
                 <p className="mt-2 flex-1 text-sm leading-relaxed text-[#777777]">
                   {product.fullDescription}
                 </p>
@@ -302,7 +304,14 @@ export function ProductCatalogFilter({
                   </div>
                 </div>
 
-                <div className="mt-6">
+                <div className="mt-6 flex flex-col gap-2">
+                  <Link
+                    href={`/products/${product.slug}`}
+                    className="inline-flex w-full items-center justify-center gap-2 border border-[#2B2B2B] bg-white px-5 py-2.5 text-sm font-semibold text-[#2B2B2B] transition-colors hover:bg-[#2B2B2B] hover:text-white"
+                  >
+                    <span>View Product Details</span>
+                    <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
+                  </Link>
                   <Link
                     href={`/contact?product=${encodeURIComponent(product.title)}#inquiry`}
                     className="inline-flex w-full items-center justify-center gap-2 bg-[#EF5B3F] px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#B5653A]"
