@@ -5,6 +5,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { useRouter } from "next/navigation";
 import {
+  Download,
   ExternalLink,
   FileText,
   Home,
@@ -483,6 +484,13 @@ export function CmsAdminShell({
                     <span>View Website</span>
                     <ExternalLink className="h-3.5 w-3.5" />
                   </Link>
+                  <a
+                    href="/api/cms/backup"
+                    className="inline-flex items-center gap-1.5 border border-[#EF5B3F] bg-white px-4 py-2 text-xs font-semibold text-[#EF5B3F] hover:bg-[#EF5B3F] hover:text-white"
+                  >
+                    <Download className="h-3.5 w-3.5" />
+                    <span>Download Backup (JSON)</span>
+                  </a>
                 </div>
               </div>
             </div>
