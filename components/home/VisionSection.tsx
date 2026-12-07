@@ -34,6 +34,28 @@ export function VisionSection({ vision }: VisionSectionProps) {
             {vision.ctaLabel}
           </Button>
         </div>
+
+        <div className="mt-12 grid grid-cols-2 gap-4 lg:grid-cols-4">
+          {[
+            { value: "35+", label: "Countries Exported", sub: "USA, EU, Gulf & Asia" },
+            { value: "100+", label: "Product Shapes", sub: "Edible, Lamps & Spa" },
+            { value: "1,000+ MT", label: "Monthly Capacity", sub: "Consistent Mine Supply" },
+            { value: "20ft / 40ft", label: "Container Loads", sub: "FCL & LCL Worldwide" },
+          ].map((stat) => (
+            <div
+              key={stat.label}
+              className="border border-white/15 bg-black/45 p-5 text-center backdrop-blur-sm transition-colors hover:border-[#EF5B3F]/70"
+            >
+              <p className="font-serif text-2xl font-bold text-[#EF5B3F] sm:text-3xl">
+                {stat.value}
+              </p>
+              <p className="mt-1.5 text-xs font-bold tracking-wider text-white uppercase">
+                {stat.label}
+              </p>
+              <p className="mt-0.5 text-[11px] text-neutral-300">{stat.sub}</p>
+            </div>
+          ))}
+        </div>
       </div>
     </section>
   );
