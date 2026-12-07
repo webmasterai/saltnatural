@@ -22,13 +22,21 @@ export function ContactCta({ contactCta }: ContactCtaProps) {
           </p>
         </div>
 
-        <Link
-          href={contactCta.ctaHref}
-          className="inline-flex w-full shrink-0 items-center justify-center gap-2 bg-white px-7 py-3.5 text-base font-semibold text-[#141414] shadow-sm transition-colors duration-200 hover:bg-[#141414] hover:text-white focus-visible:outline-3 focus-visible:outline-white focus-visible:outline-offset-2 sm:w-auto"
-        >
-          <span>{contactCta.ctaLabel}</span>
-          <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
-        </Link>
+        <div className="flex w-full shrink-0 flex-col gap-3 sm:w-auto sm:flex-row">
+          <Link
+            href="/contact?subject=Sample+Kit+Request"
+            className="inline-flex items-center justify-center gap-2 border border-white/80 bg-transparent px-6 py-3.5 text-sm font-semibold text-white transition-colors duration-200 hover:bg-white hover:text-[#141414]"
+          >
+            <span>Request Sample Kit</span>
+          </Link>
+          <Link
+            href={contactCta.ctaHref}
+            className="inline-flex items-center justify-center gap-2 bg-white px-7 py-3.5 text-base font-semibold text-[#141414] shadow-sm transition-colors duration-200 hover:bg-[#141414] hover:text-white focus-visible:outline-3 focus-visible:outline-white focus-visible:outline-offset-2"
+          >
+            <span>{contactCta.ctaLabel}</span>
+            <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
+          </Link>
+        </div>
       </div>
     </section>
   );
