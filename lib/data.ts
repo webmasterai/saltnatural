@@ -32,6 +32,7 @@ export interface ProductItem {
   fullDescription: string;
   image: string;
   alt: string;
+  gallery?: string[];
   applications: string[];
   packagingOptions: string[];
   grades: string[];
