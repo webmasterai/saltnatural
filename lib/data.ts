@@ -42,6 +42,7 @@ export const PRODUCT_MEGA_MENU: MegaMenuColumn[] = [
     heading: "Edible & Mineral Salts",
     items: [
       { label: "Rock Salt", href: "/products?category=rock-salt" },
+      { label: "Dark Pink Salt Granules", href: "/products?category=dark-pink-granules" },
       { label: "Black Color Salt", href: "/products?category=black-salt" },
       { label: "Natural Table Salt Grind", href: "/products?category=table-salt" },
       { label: "Salt Cooking Slabs", href: "/products?category=cooking-slabs" },
@@ -119,6 +120,21 @@ export const PRODUCTS: ProductItem[] = [
     applications: ["Culinary seasoning", "Grinder refills", "Food manufacturing"],
     packagingOptions: ["25 kg PP/Kraft bags", "500 g – 1 kg retail pouches", "1 MT jumbo totes"],
     grades: ["Fine (20–50 mesh)", "Coarse (2–5 mm)", "Raw Lumps (2–5 cm)"],
+  },
+  {
+    slug: "dark-pink-salt-granules",
+    categoryKey: "dark-pink-granules",
+    group: "edible-mineral",
+    groupLabel: "Edible & Mineral Salts",
+    title: "Dark Pink Salt Granules",
+    shortDescription: "Coarse 2–5 mm dark pink Himalayan salt granules.",
+    fullDescription:
+      "Uniformly sieved dark pink Himalayan rock salt granules ideal for pepper/salt grinders, gourmet food manufacturing, and bulk export packaging.",
+    image: "/images/dark-pink-salt-granules.jpg",
+    alt: "Dark pink Himalayan salt granules in bulk packaging",
+    applications: ["Grinder refills", "Food manufacturing", "Culinary seasoning"],
+    packagingOptions: ["25 kg PP/Kraft bags", "500 g – 1 kg retail pouches", "1 MT jumbo totes"],
+    grades: ["Coarse (2–5 mm)", "Medium (1–2 mm)", "Custom Sieved Mesh"],
   },
   {
     slug: "crystal-white-table-salt",
