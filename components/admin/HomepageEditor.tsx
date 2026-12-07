@@ -3,13 +3,16 @@
 import { useState } from "react";
 import { Plus, Save, Trash2 } from "lucide-react";
 import type { SiteConfig } from "@/lib/cms/types";
+import type { ProductItem } from "@/lib/data";
 import { FieldInput, FieldTextarea, ImagePickerField, type MediaFile } from "./CmsFields";
 
 interface HomepageEditorProps {
   site: SiteConfig;
+  products: ProductItem[];
   media: MediaFile[];
   canEdit: boolean;
   onSave: (nextSite: SiteConfig, label: string) => Promise<void>;
+  onOpenProductsTab: () => void;
 }
 
 const TABS = [
@@ -22,7 +25,14 @@ const TABS = [
   { id: "cta", label: "Contact CTA" },
 ] as const;
 
-export function HomepageEditor({ site, media, canEdit, onSave }: HomepageEditorProps) {
+export function HomepageEditor({
+  site,
+  products,
+  media,
+  canEdit,
+  onSave,
+  onOpenProductsTab,
+}: HomepageEditorProps) {
   const [draft, setDraft] = useState<SiteConfig>(site);
   const [tab, setTab] = useState<(typeof TABS)[number]["id"]>("hero");
   const [saving, setSaving] = useState(false);
@@ -277,7 +287,7 @@ export function HomepageEditor({ site, media, canEdit, onSave }: HomepageEditorP
       )}
 
       {tab === "products" && (
-        <div className="space-y-4 border border-neutral-200 bg-white p-6">
+        <div className="space-y-5 border border-neutral-200 bg-white p-6">
           <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
             <FieldInput
               label="Eyebrow"
@@ -298,21 +308,71 @@ export function HomepageEditor({ site, media, canEdit, onSave }: HomepageEditorP
               }
             />
           </div>
-          <FieldInput
-            label="Featured Product Slugs (comma-separated)"
-            value={hp.productsSection.featuredSlugs.join(", ")}
-            onChange={(v) =>
-              setHp({
-                productsSection: {
-                  ...hp.productsSection,
-                  featuredSlugs: v
-                    .split(",")
-                    .map((s) => s.trim())
-                    .filter(Boolean),
-                },
-              })
-            }
-          />
+
+          <div className="border-t border-neutral-100 pt-4">
+            <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <p className="text-xs font-bold tracking-wider text-neutral-700 uppercase">
+                  Select Products Shown on Homepage ({hp.productsSection.featuredSlugs.length} selected)
+                </p>
+                <p className="text-xs text-neutral-500">
+                  Check/uncheck products to display in the homepage 3-column grid.
+                </p>
+              </div>
+              <button
+                type="button"
+                onClick={onOpenProductsTab}
+                className="border border-[#EF5B3F] px-3 py-1.5 text-xs font-semibold text-[#EF5B3F] hover:bg-[#EF5B3F] hover:text-white"
+              >
+                Edit Product Details &amp; Images &rarr;
+              </button>
+            </div>
+
+            <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+              {products.map((product) => {
+                const isSelected = hp.productsSection.featuredSlugs.includes(product.slug);
+                return (
+                  <label
+                    key={product.slug}
+                    className={`flex cursor-pointer items-center gap-3 border p-3 transition-colors ${
+                      isSelected
+                        ? "border-[#EF5B3F] bg-[#FFF0E9]/50"
+                        : "border-neutral-200 hover:bg-neutral-50"
+                    }`}
+                  >
+                    <input
+                      type="checkbox"
+                      checked={isSelected}
+                      onChange={(e) => {
+                        const next = e.target.checked
+                          ? [...hp.productsSection.featuredSlugs, product.slug]
+                          : hp.productsSection.featuredSlugs.filter((s) => s !== product.slug);
+                        setHp({
+                          productsSection: {
+                            ...hp.productsSection,
+                            featuredSlugs: next,
+                          },
+                        });
+                      }}
+                      className="h-4 w-4 accent-[#EF5B3F]"
+                    />
+                    <div className="h-10 w-12 shrink-0 overflow-hidden bg-neutral-100">
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img src={product.image} alt="" className="h-full w-full object-cover" />
+                    </div>
+                    <div className="min-w-0 flex-1">
+                      <p className="truncate text-xs font-bold text-neutral-900">
+                        {product.title}
+                      </p>
+                      <p className="truncate text-[11px] text-neutral-500">
+                        {product.groupLabel}
+                      </p>
+                    </div>
+                  </label>
+                );
+              })}
+            </div>
+          </div>
         </div>
       )}
 

@@ -500,9 +500,11 @@ export function CmsAdminShell({
           {section === "homepage" && (
             <HomepageEditor
               site={site}
+              products={products}
               media={media}
               canEdit={canEdit}
               onSave={saveSite}
+              onOpenProductsTab={() => setSection("products")}
             />
           )}
 
