@@ -43,6 +43,7 @@ export const PRODUCT_MEGA_MENU: MegaMenuColumn[] = [
     items: [
       { label: "Rock Salt", href: "/products?category=rock-salt" },
       { label: "Dark Pink Salt Granules", href: "/products?category=dark-pink-granules" },
+      { label: "Dark Pink Salt Fine", href: "/products?category=dark-pink-fine" },
       { label: "Black Color Salt", href: "/products?category=black-salt" },
       { label: "Natural Table Salt Grind", href: "/products?category=table-salt" },
       { label: "Salt Cooking Slabs", href: "/products?category=cooking-slabs" },
@@ -135,6 +136,21 @@ export const PRODUCTS: ProductItem[] = [
     applications: ["Grinder refills", "Food manufacturing", "Culinary seasoning"],
     packagingOptions: ["25 kg PP/Kraft bags", "500 g – 1 kg retail pouches", "1 MT jumbo totes"],
     grades: ["Coarse (2–5 mm)", "Medium (1–2 mm)", "Custom Sieved Mesh"],
+  },
+  {
+    slug: "dark-pink-salt-fine",
+    categoryKey: "dark-pink-fine",
+    group: "edible-mineral",
+    groupLabel: "Edible & Mineral Salts",
+    title: "Dark Pink Salt Fine",
+    shortDescription: "Finely milled 20–50 mesh dark pink Himalayan salt.",
+    fullDescription:
+      "Smoothly ground dark pink Himalayan rock salt milled to fine table and food-processing grades for everyday seasoning, bakeries, and private-label shakers.",
+    image: "/images/dark-pink-salt-fine.jpg",
+    alt: "Fine milled dark pink Himalayan salt pouring from a scoop",
+    applications: ["Tabletop shakers", "Bakery & food processing", "Spice blending"],
+    packagingOptions: ["25 kg PP/Kraft bags", "500 g – 1 kg retail pouches", "1 MT jumbo totes"],
+    grades: ["Extra Fine (30–50 mesh)", "Fine Table Grade (20–50 mesh)", "Custom Mesh"],
   },
   {
     slug: "crystal-white-table-salt",

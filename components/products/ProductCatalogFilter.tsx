@@ -22,6 +22,7 @@ const GROUP_TABS: { id: "all" | ProductGroup; label: string }[] = [
 const CATEGORY_ALIASES: Record<string, string> = {
   "rock-salt": "rock-salt",
   "dark-pink-granules": "dark-pink-granules",
+  "dark-pink-fine": "dark-pink-fine",
   "table-salt": "table-salt",
   "black-salt": "black-salt",
   "cooking-slabs": "cooking-slabs",
