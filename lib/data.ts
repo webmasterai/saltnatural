@@ -219,8 +219,8 @@ export const PRODUCTS: ProductItem[] = [
     shortDescription: "Essential trace-mineral nutrition for livestock.",
     fullDescription:
       "Dense, weather-resistant natural Himalayan salt lick blocks and rope-hung cylinders for cattle, horses, sheep, and wildlife.",
-    image: "/images/animal-lick-salt-new.jpg",
-    alt: "Natural rough-cut pink Himalayan mineral salt lick blocks",
+    image: "/images/animal-lick-salt-horse.jpg",
+    alt: "Horse licking a rope-hung pink Himalayan mineral salt lick block",
     applications: ["Dairy & beef cattle", "Equine nutrition", "Pasture & stable mineral supply"],
     packagingOptions: ["2–3 kg rope-hung blocks", "5 kg & 10 kg blocks", "Palletized export crates"],
     grades: ["Natural Raw Lumps", "Drilled Cylinder Licks", "Compressed Mineral Blocks"],
