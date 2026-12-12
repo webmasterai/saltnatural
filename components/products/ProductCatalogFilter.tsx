@@ -44,6 +44,8 @@ const CATEGORY_ALIASES: Record<string, string> = {
   "salt-ball": "salt-ball",
   "salt-crystal-bean-egg": "salt-crystal-bean-egg",
   "animal-licks": "animal-licks",
+  "black-salt-25-mesh": "black-salt-25-mesh",
+  "dark-pink-25-30-mesh": "dark-pink-25-30-mesh",
 };
 
 export function ProductCatalogFilter({
@@ -294,14 +296,16 @@ export function ProductCatalogFilter({
                     </ul>
                   </div>
 
-                  <div>
-                    <h3 className="text-[11px] font-bold tracking-wider text-[#B5653A] uppercase">
-                      Export Packaging
-                    </h3>
-                    <p className="mt-1 text-xs text-[#777777]">
-                      {product.packagingOptions.join(" • ")}
-                    </p>
-                  </div>
+                  {product.packagingOptions.length > 0 && (
+                    <div>
+                      <h3 className="text-[11px] font-bold tracking-wider text-[#B5653A] uppercase">
+                        Export Packaging
+                      </h3>
+                      <p className="mt-1 text-xs text-[#777777]">
+                        {product.packagingOptions.join(" • ")}
+                      </p>
+                    </div>
+                  )}
                 </div>
 
                 <div className="mt-6 flex flex-col gap-2">

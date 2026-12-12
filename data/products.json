@@ -651,5 +651,37 @@
       "Drilled Cylinder Licks",
       "Compressed Mineral Blocks"
     ]
+  },
+  {
+    "slug": "black-salt-25-mesh",
+    "categoryKey": "black-salt-25-mesh",
+    "group": "edible-mineral",
+    "groupLabel": "Edible & Mineral Salts",
+    "title": "Black Salt (25 Mesh)",
+    "shortDescription": "Finely sieved black salt in 25 mesh, for food seasoning and bulk export packaging.",
+    "fullDescription": "Finely sieved black salt in 25 mesh, for food seasoning and bulk export packaging.",
+    "image": "/images/black-salt-25-mesh.jpg",
+    "alt": "Finely sieved 25 mesh black salt for food seasoning and bulk export packaging",
+    "applications": [],
+    "packagingOptions": [],
+    "grades": [
+      "25 Mesh"
+    ]
+  },
+  {
+    "slug": "dark-pink-25-30-mesh",
+    "categoryKey": "dark-pink-25-30-mesh",
+    "group": "edible-mineral",
+    "groupLabel": "Edible & Mineral Salts",
+    "title": "Himalayan Rock Salt Dark Pink (25/30 Mesh)",
+    "shortDescription": "Dark pink Himalayan rock salt in 25/30 mesh, sieved for food and bulk export packaging.",
+    "fullDescription": "Dark pink Himalayan rock salt in 25/30 mesh, sieved for food and bulk export packaging.",
+    "image": "/images/dark-pink-25-30-mesh.jpg",
+    "alt": "Dark pink Himalayan rock salt sieved to 25/30 mesh for food and bulk export packaging",
+    "applications": [],
+    "packagingOptions": [],
+    "grades": [
+      "25/30 Mesh"
+    ]
   }
 ]
