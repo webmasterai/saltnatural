@@ -148,21 +148,19 @@ export default async function ProductDetailPage({
                 </ul>
               </div>
 
-              {product.packagingOptions.length > 0 && (
-                <div>
-                  <h3 className="text-xs font-bold tracking-wider text-[#B5653A] uppercase">
-                    Export Packaging
-                  </h3>
-                  <ul className="mt-3 space-y-2 text-sm text-[#2B2B2B]">
-                    {product.packagingOptions.map((p) => (
-                      <li key={p} className="flex items-center gap-2">
-                        <Check className="h-4 w-4 shrink-0 text-[#EF5B3F]" aria-hidden="true" />
-                        <span>{p}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              )}
+              <div>
+                <h3 className="text-xs font-bold tracking-wider text-[#B5653A] uppercase">
+                  Export Packaging
+                </h3>
+                <ul className="mt-3 space-y-2 text-sm text-[#2B2B2B]">
+                  {product.packagingOptions.map((p) => (
+                    <li key={p} className="flex items-center gap-2">
+                      <Check className="h-4 w-4 shrink-0 text-[#EF5B3F]" aria-hidden="true" />
+                      <span>{p}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
             </div>
 
             {product.applications.length > 0 && (
