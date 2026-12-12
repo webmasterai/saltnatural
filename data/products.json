@@ -11,8 +11,7 @@
     "alt": "Raw dark pink Himalayan rock salt crystals",
     "gallery": [
       "/images/rock-salt-detail.jpg",
-      "/images/himalayan-rock-salt-dark-pink-raw.jpg",
-      "/images/dark-pink-25-30-mesh.webp"
+      "/images/himalayan-rock-salt-dark-pink-raw.jpg"
     ],
     "applications": [
       "Culinary seasoning",
@@ -118,6 +117,9 @@
     "fullDescription": "Smoothly ground dark pink Himalayan rock salt milled to fine table and food-processing grades for everyday seasoning, bakeries, and private-label shakers.",
     "image": "/images/dark-pink-salt-fine.jpg",
     "alt": "Fine milled dark pink Himalayan salt pouring from a scoop",
+    "gallery": [
+      "/images/dark-pink-25-30-mesh.webp"
+    ],
     "applications": [
       "Tabletop shakers",
       "Bakery & food processing",
