@@ -338,7 +338,7 @@
     "mapEyebrow": "Location",
     "mapTitle": "Khewra Salt Range, Pakistan",
     "mapSubtitle": "Khewra / Pind Dadan Khan, District Jhelum, Punjab",
-    "mapEmbedUrl": "https://www.openstreetmap.org/export/embed.html?bbox=72.9700%2C32.6150%2C73.0400%2C32.6650&layer=mapnik&marker=32.6410%2C73.0080",
+    "mapEmbedUrl": "https://maps.google.com/maps?q=32.6410,73.0080&z=14&output=embed",
     "resourcesTitle": "Review Specifications Before Ordering",
     "resourcesSubtitle": "Explore our complete catalog of grades, packaging formats, and mine heritage."
   }

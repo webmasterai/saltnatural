@@ -179,7 +179,27 @@ export default async function ContactPage({ searchParams }: ContactPageProps) {
               src={c.mapEmbedUrl}
               className="h-[280px] w-full border-0 sm:h-[420px]"
               loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
             />
+          </div>
+
+          <div className="mt-4 flex flex-col items-start justify-between gap-3 border border-neutral-200 bg-[#FAFAFA] px-5 py-4 sm:flex-row sm:items-center">
+            <div className="flex items-start gap-2.5 text-sm text-[#2B2B2B]">
+              <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#EF5B3F]" aria-hidden="true" />
+              <span>
+                <strong className="font-semibold">{f.headOffice.companyName}:</strong>{" "}
+                {f.headOffice.address}
+              </span>
+            </div>
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=32.6410,73.0080"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex shrink-0 items-center gap-2 border border-neutral-300 bg-white px-4 py-2 text-xs font-semibold tracking-wide text-[#2B2B2B] uppercase transition-colors hover:border-[#EF5B3F] hover:text-[#EF5B3F]"
+            >
+              <span>Open in Google Maps</span>
+              <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+            </a>
           </div>
         </div>
       </section>

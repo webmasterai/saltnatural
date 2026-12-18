@@ -9,8 +9,10 @@ interface ProductsSectionProps {
 }
 
 export function ProductsSection({ section, products }: ProductsSectionProps) {
-  const slugSet = new Set(section.featuredSlugs);
-  const featured = products.filter((p) => slugSet.has(p.slug));
+  const productMap = new Map(products.map((p) => [p.slug, p]));
+  const featured = section.featuredSlugs
+    .map((slug) => productMap.get(slug))
+    .filter((p): p is ProductItem => Boolean(p));
   const list = featured.length > 0 ? featured : products.slice(0, 6);
 
   return (

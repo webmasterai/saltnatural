@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowRight, Check, ChevronRight } from "lucide-react";
 import { getProducts, getSiteConfig } from "@/lib/cms/store";
 import { ContactCta } from "@/components/home/ContactCta";
+import { ProductImageGallery } from "@/components/products/ProductImageGallery";
 
 export const dynamic = "force-dynamic";
 
@@ -108,21 +109,13 @@ export default async function ProductDetailPage({
 
       {/* Main Product Detail */}
       <section className="py-12 sm:py-16">
-        <div className="mx-auto grid max-w-7xl grid-cols-1 gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:gap-12 lg:px-8">
-          <div className="lg:col-span-6">
-            <div className="relative aspect-[4/3] w-full overflow-hidden border border-neutral-200 bg-[#EDEDED] shadow-sm">
-              <Image
-                src={product.image}
-                alt={product.alt}
-                fill
-                priority
-                sizes="(max-width: 1024px) 100vw, 50vw"
-                className="object-cover"
-              />
-            </div>
-          </div>
-
-          <div className="lg:col-span-6">
+        <ProductImageGallery
+          title={product.title}
+          mainImage={product.image}
+          mainAlt={product.alt}
+          gallery={product.gallery}
+        >
+          <div>
             <p className="text-xs font-bold tracking-[0.16em] text-[#B5653A] uppercase">
               Product Description
             </p>
@@ -198,31 +191,7 @@ export default async function ProductDetailPage({
               </Link>
             </div>
           </div>
-        </div>
-
-        {product.gallery && product.gallery.length > 0 && (
-          <div className="mx-auto mt-14 max-w-7xl border-t border-neutral-200 px-4 pt-10 sm:px-6 lg:px-8">
-            <h3 className="mb-5 font-serif text-xl font-bold text-[#2B2B2B]">
-              Product Gallery
-            </h3>
-            <div className="grid grid-cols-2 gap-4 sm:grid-cols-4">
-              {product.gallery.map((imgSrc, idx) => (
-                <div
-                  key={`${imgSrc}-${idx}`}
-                  className="relative aspect-square overflow-hidden border border-neutral-200 bg-[#141414] shadow-sm"
-                >
-                  <Image
-                    src={imgSrc}
-                    alt={`${product.title} view ${idx + 1}`}
-                    fill
-                    className="object-cover transition-transform duration-300 hover:scale-105"
-                    sizes="(max-width: 640px) 50vw, 25vw"
-                  />
-                </div>
-              ))}
-            </div>
-          </div>
-        )}
+        </ProductImageGallery>
       </section>
 
       {/* Related Products */}
