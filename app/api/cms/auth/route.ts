@@ -36,7 +36,7 @@ export async function POST(request: Request) {
       );
     }
 
-    await setSessionCookie(user.id);
+    await setSessionCookie(user.id, user.tokenVersion ?? 1);
     await logActivity(user.name, "Signed in to CMS", "Auth");
     return NextResponse.json({ user: toSafeUser(user) });
   } catch {

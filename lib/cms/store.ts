@@ -123,9 +123,6 @@ export async function logActivity(
 }
 
 export async function getUsers(): Promise<CmsUser[]> {
-  const defaultEmail = (process.env.CMS_ADMIN_EMAIL || "admin@saltnatural.com").toLowerCase();
-  const defaultPassword = process.env.CMS_ADMIN_PASSWORD || "NaturalSalt@2026";
-
   await ensureDir(DATA_DIR);
   const filePath = path.join(DATA_DIR, "users.json");
   try {
@@ -135,16 +132,23 @@ export async function getUsers(): Promise<CmsUser[]> {
       return parsed;
     }
   } catch {
-    // Seed below
+    // Seed below only if explicit bootstrap credentials are configured
+  }
+
+  const bootstrapEmail = process.env.CMS_ADMIN_EMAIL?.trim().toLowerCase();
+  const bootstrapPassword = process.env.CMS_ADMIN_PASSWORD;
+  if (!bootstrapEmail || !bootstrapPassword || bootstrapPassword.length < 8) {
+    return [];
   }
 
   const seeded: CmsUser[] = [
     {
       id: crypto.randomUUID(),
       name: "CMS Administrator",
-      email: defaultEmail,
+      email: bootstrapEmail,
       role: "Owner",
-      passwordHash: hashPassword(defaultPassword),
+      passwordHash: hashPassword(bootstrapPassword),
+      tokenVersion: 1,
       createdAt: new Date().toISOString(),
     },
   ];

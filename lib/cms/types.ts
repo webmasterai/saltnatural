@@ -6,6 +6,7 @@ export interface CmsUser {
   email: string;
   role: AdminRole;
   passwordHash: string;
+  tokenVersion?: number;
   createdAt: string;
 }
 
