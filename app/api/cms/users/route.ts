@@ -88,8 +88,8 @@ export async function PATCH(request: Request) {
           { status: 400 }
         );
       }
-      if (isSelf && body.currentPassword !== undefined) {
-        if (!verifyPassword(body.currentPassword, target.passwordHash)) {
+      if (isSelf) {
+        if (!body.currentPassword || !verifyPassword(body.currentPassword, target.passwordHash)) {
           return NextResponse.json(
             { error: "Current password is incorrect." },
             { status: 400 }
