@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { canManageUsers, getCurrentCmsUser } from "@/lib/cms/auth";
+import { canManageUsers, getCurrentCmsUser, setSessionCookie } from "@/lib/cms/auth";
 import {
   createCmsUser,
   getUsers,
@@ -88,8 +88,8 @@ export async function PATCH(request: Request) {
           { status: 400 }
         );
       }
-      if (isSelf && body.currentPassword !== undefined) {
-        if (!verifyPassword(body.currentPassword, target.passwordHash)) {
+      if (isSelf) {
+        if (!body.currentPassword || !verifyPassword(body.currentPassword, target.passwordHash)) {
           return NextResponse.json(
             { error: "Current password is incorrect." },
             { status: 400 }
@@ -97,6 +97,7 @@ export async function PATCH(request: Request) {
         }
       }
       target.passwordHash = hashPassword(body.newPassword);
+      target.tokenVersion = (target.tokenVersion ?? 1) + 1;
     }
 
     if (body.name?.trim()) {
@@ -108,6 +109,9 @@ export async function PATCH(request: Request) {
     }
 
     await saveUsers(users);
+    if (isSelf && body.newPassword) {
+      await setSessionCookie(target.id, target.tokenVersion ?? 1);
+    }
     await logActivity(
       current.name,
       isSelf ? "Updated profile / password" : `Updated user ${target.email}`,

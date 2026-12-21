@@ -15,12 +15,14 @@ function getSecret(): string {
 
 interface SessionPayload {
   userId: string;
+  tokenVersion?: number;
   exp: number;
 }
 
-export function createSessionToken(userId: string): string {
+export function createSessionToken(userId: string, tokenVersion = 1): string {
   const payload: SessionPayload = {
     userId,
+    tokenVersion,
     exp: Math.floor(Date.now() / 1000) + SESSION_MAX_AGE_SEC,
   };
   const encoded = Buffer.from(JSON.stringify(payload), "utf8").toString(
@@ -67,12 +69,16 @@ export async function getCurrentCmsUser(): Promise<SafeCmsUser | null> {
 
   const users = await getUsers();
   const user = users.find((u) => u.id === payload.userId);
-  return user ? toSafeUser(user) : null;
+  if (!user) return null;
+  if ((user.tokenVersion ?? 1) !== (payload.tokenVersion ?? 1)) {
+    return null;
+  }
+  return toSafeUser(user);
 }
 
-export async function setSessionCookie(userId: string): Promise<void> {
+export async function setSessionCookie(userId: string, tokenVersion = 1): Promise<void> {
   const cookieStore = await cookies();
-  cookieStore.set(SESSION_COOKIE, createSessionToken(userId), {
+  cookieStore.set(SESSION_COOKIE, createSessionToken(userId, tokenVersion), {
     httpOnly: true,
     sameSite: "lax",
     path: "/",
