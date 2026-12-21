@@ -3,10 +3,10 @@ import { Hero } from "@/components/home/Hero";
 import { AboutSection } from "@/components/home/AboutSection";
 import { ProductsSection } from "@/components/home/ProductsSection";
 import { VisionSection } from "@/components/home/VisionSection";
-import { SaltTherapy } from "@/components/home/SaltTherapy";
 import { WhyChooseSection } from "@/components/home/WhyChooseSection";
 import { ContactCta } from "@/components/home/ContactCta";
 import { TrustStrip } from "@/components/home/TrustAndStatsStrip";
+import { MotionReveal } from "@/components/ui/MotionReveal";
 
 export const dynamic = "force-dynamic";
 
@@ -17,11 +17,16 @@ export default async function HomePage() {
     <>
       <Hero slides={site.homepage.heroSlides} />
       <TrustStrip />
-      <AboutSection about={site.homepage.about} />
+      <MotionReveal>
+        <AboutSection about={site.homepage.about} />
+      </MotionReveal>
       <ProductsSection section={site.homepage.productsSection} products={products} />
-      <VisionSection vision={site.homepage.vision} />
-      <SaltTherapy saltTherapy={site.homepage.saltTherapy} />
-      <WhyChooseSection whyChoose={site.homepage.whyChoose} />
+      <MotionReveal>
+        <VisionSection vision={site.homepage.vision} />
+      </MotionReveal>
+      <MotionReveal>
+        <WhyChooseSection whyChoose={site.homepage.whyChoose} />
+      </MotionReveal>
       <ContactCta contactCta={site.homepage.contactCta} />
     </>
   );

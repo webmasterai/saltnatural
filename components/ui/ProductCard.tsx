@@ -8,14 +8,14 @@ interface ProductCardProps {
 
 export function ProductCard({ product }: ProductCardProps) {
   return (
-    <article className="group flex flex-col overflow-hidden border border-neutral-200/80 bg-white shadow-xs transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md">
+    <article className="group flex h-full flex-col overflow-hidden border border-neutral-200/80 bg-white shadow-xs transition-shadow duration-200 [@media(hover:hover)]:hover:shadow-md">
       <div className="relative aspect-[16/9] w-full overflow-hidden bg-[#FFF0E9]">
         <Image
           src={product.image}
           alt={product.alt}
           fill
           sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-          className="object-cover transition-transform duration-300 group-hover:scale-[1.03]"
+          className="object-cover transition-transform duration-250 ease-out [@media(hover:hover)]:group-hover:scale-[1.03]"
         />
       </div>
 

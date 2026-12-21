@@ -121,7 +121,7 @@ export function ProductImageGallery({
             src={mainImage}
             alt={mainAlt}
             fill
-            className="object-cover transition-transform duration-300 group-hover:scale-105"
+            className="object-cover transition-transform duration-200 group-hover:scale-[1.03]"
             sizes="(max-width: 1024px) 100vw, 50vw"
             priority
           />
@@ -157,7 +157,7 @@ export function ProductImageGallery({
                     src={imgSrc}
                     alt={`${title} view ${idx + 1}`}
                     fill
-                    className="object-cover transition-transform duration-300 group-hover:scale-105"
+                    className="object-cover transition-transform duration-200 group-hover:scale-[1.03]"
                     sizes="(max-width: 640px) 50vw, 25vw"
                   />
                   <span className="pointer-events-none absolute right-2 bottom-2 inline-flex items-center gap-1 bg-black/75 px-2.5 py-1 text-[11px] font-medium text-white backdrop-blur-xs transition-colors group-hover:bg-[#EF5B3F]">

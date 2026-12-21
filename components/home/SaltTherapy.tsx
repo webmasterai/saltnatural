@@ -8,7 +8,7 @@ interface SaltTherapyProps {
 
 export function SaltTherapy({ saltTherapy }: SaltTherapyProps) {
   return (
-    <section className="bg-white py-16 sm:py-20">
+    <section className="bg-white pt-8 pb-16 sm:pt-10 sm:pb-20">
       <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:gap-12 lg:px-8">
         <div className="lg:col-span-7">
           <div className="relative aspect-[16/10] w-full overflow-hidden border border-neutral-200 shadow-md">
